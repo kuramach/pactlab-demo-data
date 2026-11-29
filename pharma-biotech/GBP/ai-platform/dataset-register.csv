@@ -1,0 +1,6 @@
+dataset_id,name,kind,source,owner,licence,commercial_use,human_subjects,consent_basis,version,size,storage
+DS-01,Helixa kinase assay results,assay_results,in_house,Helixa Biosciences Ltd,Proprietary (company-owned),yes,no,,v7,"480,000 records",Company cloud bucket (EU region)
+DS-02,Public protein structures extract,protein_structures,public,Public structure archive (synthetic),CC0-1.0,yes,no,,2026-06,1.2 TB,Company cloud bucket (EU region)
+DS-03,StructuraBase conformer library,compound_library,vendor,Structura Data Ltd (synthetic),CC-BY-NC-4.0,no,no,,3.1,"9,000,000 conformers",Company cloud bucket (EU region)
+DS-04,Orrin screening data,assay_results,partner,Orrin Biopharma (synthetic),Orrin platform collaboration agreement,yes,no,,2025-11,"120,000 records",Partner environment
+DS-05,Tumour omics cohort,omics,partner,Northfield University Hospital (synthetic),Data sharing agreement DSA-2023-04,yes,yes,"Broad research consent, ethics approval ETH-2023-117 (synthetic)",2,"2,400 samples",Partner trusted research environment

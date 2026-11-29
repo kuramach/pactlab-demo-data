@@ -1,0 +1,120 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R] /Count 9 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 232 >>
+stream
+BT /F1 11 Tf 72 740 Td 14 TL (Helixa Biosciences B.V.  data-room extracts \(synthetic demo data\)) Tj T* () Tj T* (Each page reproduces one structured extract from this folder. All names and figures are) Tj T* (fictional.) Tj T* ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 423 >>
+stream
+BT /F1 11 Tf 72 740 Td 14 TL (patent-schedule.csv  Patent families, products and expiry dates) Tj T* () Tj T* (family | product | jurisdiction | type | expiry) Tj T* (PF-01 | Product A | US | composition of matter | 2028-03-31) Tj T* (PF-01 | Product A | EP | composition of matter | 2028-06-30) Tj T* (PF-02 | Product A | US | formulation | 2033-11-30) Tj T* (PF-03 | Product B | US | method of use | 2033-08-31) Tj T* ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 353 >>
+stream
+BT /F1 11 Tf 72 740 Td 14 TL (pipeline.csv  Development pipeline: each programme's claimed phase and next milestone) Tj T* () Tj T* (programme | indication | phase | next_milestone | expected) Tj T* (PX-410 | Idiopathic pulmonary fibrosis | Phase 2 | Phase 2 interim data | 2027-Q4) Tj T* (PX-330 | Dry eye | Phase 1 | Phase 2 start | 2027-Q3) Tj T* ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 374 >>
+stream
+BT /F1 11 Tf 72 740 Td 14 TL (trial-registry.csv  Trial-registry records for the pipeline programmes, as filed) Tj T* () Tj T* (registry_id | programme | phase | status | start_date | primary_completion) Tj T* (CTR-2025-04101 | PX-410 | Phase 1 | recruiting | 2025-03-10 | 2027-02-28) Tj T* (CTR-2024-03301 | PX-330 | Phase 1 | completed | 2024-02-01 | 2026-06-30) Tj T* ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 523 >>
+stream
+BT /F1 11 Tf 72 740 Td 14 TL (obligations-model.csv  The seller's model of milestones, royalties and licence fees owed) Tj T* () Tj T* (obligation_id | counterparty | kind | trigger | amount | rate | expected) Tj T* (OB-01 | Brennick Biologics \(synthetic\) | milestone | Phase 3 start \(PX-330\) | 23000000.00 |) Tj T* (| 2029-Q1) Tj T* (OB-02 | Brennick Biologics \(synthetic\) | royalty | Net sales of PX-330 | | 0.06 |) Tj T* (OB-03 | Brennick Biologics \(synthetic\) | licence_fee | | 230000.00 | | Annually) Tj T* ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 433 >>
+stream
+BT /F1 11 Tf 72 740 Td 14 TL (rd-roster.csv  R&D roster by pseudonymous reference: programmes led and patent families as) Tj T* (inventor) Tj T* () Tj T* (scientist_ref | function | programmes_led | patent_families) Tj T* (S-01 | Discovery chemistry | 2 | 3) Tj T* (S-02 | Clinical development | 0 | 0) Tj T* (S-03 | Formulation | 0 | 1) Tj T* (S-04 | Translational biology | 0 | 0) Tj T* (ML-01 | Machine learning | 0 | 0) Tj T* ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 836 >>
+stream
+BT /F1 11 Tf 72 740 Td 14 TL (pnl.csv  Profit and loss by fiscal year, FY2021 to FY2025) Tj T* () Tj T* (Line | FY2021 | FY2022 | FY2023 | FY2024 | FY2025) Tj T* (Royalty revenue | 5490385.96 | 5584131.36 | 5679295.24 | 5762300.58 | 5870981.82) Tj T* (Product supply revenue | 1448791.21 | 1543046.02 | 1638951.37 | 1742941.71 | 1862124.22) Tj T* (Licence fee revenue | 364393.50 | 383697.40 | 409895.82 | 435781.07 | 456794.95) Tj T* (Cost of product supply | 622980.22 | 663509.79 | 688359.58 | 732035.52 | 763470.93) Tj T* (Research and development | 20424000.00 | 20148000.00 | 20240000.00 | 20516000.00 |) Tj T* (20332000.00) Tj T* (Royalties paid to licensors | 160678.55 | 157728.37 | 162290.99 | 158820.47 | 163798.02) Tj T* (General and administrative | 1533749.84 | 1502174.96 | 1468347.06 | 1429384.20 | 1392283.17) Tj T* ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 1490 >>
+stream
+BT /F1 11 Tf 72 740 Td 14 TL (dataset-register.csv  Dataset register: what each dataset is, its source, owner, licence) Tj T* (and consent basis \(metadata only\)) Tj T* () Tj T* (dataset_id | name | kind | source | owner | licence | commercial_use | human_subjects |) Tj T* (consent_basis | version | size | storage) Tj T* (DS-01 | Helixa kinase assay results | assay_results | in_house | Helixa Biosciences B.V. |) Tj T* (Proprietary \(company-owned\) | yes | no | | v7 | 480,000 records | Company cloud bucket \(EU) Tj T* (region\)) Tj T* (DS-02 | Public protein structures extract | protein_structures | public | Public structure) Tj T* (archive \(synthetic\) | CC0-1.0 | yes | no | | 2026-06 | 1.2 TB | Company cloud bucket \(EU) Tj T* (region\)) Tj T* (DS-03 | StructuraBase conformer library | compound_library | vendor | Structura Data Ltd) Tj T* (\(synthetic\) | CC-BY-NC-4.0 | no | no | | 3.1 | 9,000,000 conformers | Company cloud bucket) Tj T* (\(EU region\)) Tj T* (DS-04 | Orrin screening data | assay_results | partner | Orrin Biopharma \(synthetic\) | Orrin) Tj T* (platform collaboration agreement | yes | no | | 2025-11 | 120,000 records | Partner) Tj T* (environment) Tj T* (DS-05 | Tumour omics cohort | omics | partner | Northfield University Hospital \(synthetic\) |) Tj T* (Data sharing agreement DSA-2023-04 | yes | yes | Broad research consent, ethics approval) Tj T* (ETH-2023-117 \(synthetic\) | 2 | 2,400 samples | Partner trusted research environment) Tj T* ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 21 0 R >>
+endobj
+21 0 obj
+<< /Length 1174 >>
+stream
+BT /F1 11 Tf 72 740 Td 14 TL (model-register.csv  Model register: purpose, training datasets, weights and licence, the) Tj T* (validation claim and the lab evidence) Tj T* () Tj T* (model_id | name | purpose | commercial | training_datasets | weights | weights_licence |) Tj T* (licence_source | owner | lead_ref | claim | claimed_hit_rate | lab_tested | lab_confirmed |) Tj T* (lab_evidence) Tj T* (M-01 | HelixGen | generative design | yes | DS-01; DS-03 | in_house | | | Helixa Biosciences) Tj T* (B.V. | ML-01 | A 32% hit rate on novel kinase binders | 0.32 | 50 | 4 | ASSAY-2025-031;) Tj T* (ASSAY-2025-044) Tj T* (M-02 | HelixFold-tuned | structure prediction | yes | DS-02; DS-04 | third_party |) Tj T* (Apache-2.0 | LICENSE file in the vendor model release v2.1 \(synthetic\) | Foldwise Consortium) Tj T* (\(synthetic\) | ML-01 | | | | |) Tj T* (M-03 | ADMET-Screen | ADMET | yes | DS-01; DS-05 | in_house | | | Helixa Biosciences B.V. |) Tj T* (ML-02 | A 20% hit rate on hepatotoxicity flags | 0.20 | 40 | 9 | ASSAY-2026-007) Tj T* (M-04 | TargetRank | target identification | no | DS-05 | in_house | | | Helixa Biosciences) Tj T* (B.V. | ML-01 | | | | |) Tj T* ET
+endstream
+endobj
+xref
+0 22
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000169 00000 n 
+0000000239 00000 n 
+0000000365 00000 n 
+0000000648 00000 n 
+0000000774 00000 n 
+0000001248 00000 n 
+0000001374 00000 n 
+0000001778 00000 n 
+0000001906 00000 n 
+0000002332 00000 n 
+0000002460 00000 n 
+0000003035 00000 n 
+0000003163 00000 n 
+0000003648 00000 n 
+0000003776 00000 n 
+0000004664 00000 n 
+0000004792 00000 n 
+0000006335 00000 n 
+0000006463 00000 n 
+trailer
+<< /Size 22 /Root 1 0 R >>
+startxref
+7690
+%%EOF
