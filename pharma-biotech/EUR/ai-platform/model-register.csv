@@ -1,0 +1,5 @@
+model_id,name,purpose,commercial,training_datasets,weights,weights_licence,licence_source,owner,lead_ref,claim,claimed_hit_rate,lab_tested,lab_confirmed,lab_evidence
+M-01,HelixGen,generative design,yes,DS-01; DS-03,in_house,,,Helixa Biosciences B.V.,ML-01,A 32% hit rate on novel kinase binders,0.32,50,4,ASSAY-2025-031; ASSAY-2025-044
+M-02,HelixFold-tuned,structure prediction,yes,DS-02; DS-04,third_party,Apache-2.0,LICENSE file in the vendor model release v2.1 (synthetic),Foldwise Consortium (synthetic),ML-01,,,,,
+M-03,ADMET-Screen,ADMET,yes,DS-01; DS-05,in_house,,,Helixa Biosciences B.V.,ML-02,A 20% hit rate on hepatotoxicity flags,0.20,40,9,ASSAY-2026-007
+M-04,TargetRank,target identification,no,DS-05,in_house,,,Helixa Biosciences B.V.,ML-01,,,,,
