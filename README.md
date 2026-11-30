@@ -39,6 +39,10 @@ Each pack comes in **USD**, **EUR** and **GBP**: the same business model as a se
 | [Multifamily syndication](multifamily-syndication/) | Ashgrove Residential is a multifamily sponsor buying Briarwood Commons, a 204-unit garden-style community, and raising the equity from accredited investors. Sponsor-side: you are the sponsor testing the property and the offering. | [USD](multifamily-syndication/USD/) · [EUR](multifamily-syndication/EUR/) · [GBP](multifamily-syndication/GBP/) |
 | [Startup equity SPV](startup-spv/) | Halyard Syndicate pools five investors into Halyard Lumen Seed SPV LLC, which takes one line in Lumen Labs' seed round. Organizer-side: you are the organizer testing the round and the vehicle. | [USD](startup-spv/USD/) · [EUR](startup-spv/EUR/) · [GBP](startup-spv/GBP/) |
 
+## Verified sources
+
+[`verified-sources/northwind/`](verified-sources/northwind/): the Stripe billing exports of two synthetic QuickBooks Online companies, Northwind Analytics' cooked books and their clean twin. A pact pulls the ledgers themselves through Pactlab's fixture; upload the matching Stripe file and run forensics. The folder's README lists each planted defect and the draft it raises.
+
 ## Case studies
 
 What Pactlab learns from good and bad pact outcomes, and how it can protect future pacts. Each study is public record only, with every fact cited in its `sources.csv`.
