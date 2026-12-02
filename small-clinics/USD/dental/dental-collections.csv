@@ -1,0 +1,346 @@
+month,payer,payer_class,gross_production,adjustments,collected
+2021-01,Coastal Dental PPO (synthetic),ppo,91620.00,30365.49,61254.51
+2021-01,Summit Dental Plan (synthetic),ppo,76350.00,25304.57,51045.43
+2021-01,Metro Smiles PPO (synthetic),ppo,45810.00,15182.74,30627.26
+2021-01,Fee for service,fee_for_service,61080.00,5060.91,56019.09
+2021-01,State Medicaid dental (synthetic),medicaid,30540.00,12652.29,17887.71
+2021-02,Coastal Dental PPO (synthetic),ppo,88470.00,29321.49,59148.51
+2021-02,Summit Dental Plan (synthetic),ppo,73725.00,24434.57,49290.43
+2021-02,Metro Smiles PPO (synthetic),ppo,44235.00,14660.74,29574.26
+2021-02,Fee for service,fee_for_service,58980.00,4886.91,54093.09
+2021-02,State Medicaid dental (synthetic),medicaid,29490.00,12217.29,17272.71
+2021-03,Coastal Dental PPO (synthetic),ppo,89550.00,29679.43,59870.57
+2021-03,Summit Dental Plan (synthetic),ppo,74625.00,24732.86,49892.14
+2021-03,Metro Smiles PPO (synthetic),ppo,44775.00,14839.71,29935.29
+2021-03,Fee for service,fee_for_service,59700.00,4946.57,54753.43
+2021-03,State Medicaid dental (synthetic),medicaid,29850.00,12366.43,17483.57
+2021-04,Coastal Dental PPO (synthetic),ppo,91440.00,30305.83,61134.17
+2021-04,Summit Dental Plan (synthetic),ppo,76200.00,25254.86,50945.14
+2021-04,Metro Smiles PPO (synthetic),ppo,45720.00,15152.91,30567.09
+2021-04,Fee for service,fee_for_service,60960.00,5050.97,55909.03
+2021-04,State Medicaid dental (synthetic),medicaid,30480.00,12627.43,17852.57
+2021-05,Coastal Dental PPO (synthetic),ppo,91800.00,30425.14,61374.86
+2021-05,Summit Dental Plan (synthetic),ppo,76500.00,25354.29,51145.71
+2021-05,Metro Smiles PPO (synthetic),ppo,45900.00,15212.57,30687.43
+2021-05,Fee for service,fee_for_service,61200.00,5070.86,56129.14
+2021-05,State Medicaid dental (synthetic),medicaid,30600.00,12677.14,17922.86
+2021-06,Coastal Dental PPO (synthetic),ppo,88740.00,29410.97,59329.03
+2021-06,Summit Dental Plan (synthetic),ppo,73950.00,24509.14,49440.86
+2021-06,Metro Smiles PPO (synthetic),ppo,44370.00,14705.49,29664.51
+2021-06,Fee for service,fee_for_service,59160.00,4901.83,54258.17
+2021-06,State Medicaid dental (synthetic),medicaid,29580.00,12254.57,17325.43
+2021-07,Coastal Dental PPO (synthetic),ppo,89370.00,29619.77,59750.23
+2021-07,Summit Dental Plan (synthetic),ppo,74475.00,24683.14,49791.86
+2021-07,Metro Smiles PPO (synthetic),ppo,44685.00,14809.89,29875.11
+2021-07,Fee for service,fee_for_service,59580.00,4936.63,54643.37
+2021-07,State Medicaid dental (synthetic),medicaid,29790.00,12341.57,17448.43
+2021-08,Coastal Dental PPO (synthetic),ppo,89100.00,29530.29,59569.71
+2021-08,Summit Dental Plan (synthetic),ppo,74250.00,24608.57,49641.43
+2021-08,Metro Smiles PPO (synthetic),ppo,44550.00,14765.14,29784.86
+2021-08,Fee for service,fee_for_service,59400.00,4921.71,54478.29
+2021-08,State Medicaid dental (synthetic),medicaid,29700.00,12304.29,17395.71
+2021-09,Coastal Dental PPO (synthetic),ppo,90540.00,30007.54,60532.46
+2021-09,Summit Dental Plan (synthetic),ppo,75450.00,25006.29,50443.71
+2021-09,Metro Smiles PPO (synthetic),ppo,45270.00,15003.77,30266.23
+2021-09,Fee for service,fee_for_service,60360.00,5001.26,55358.74
+2021-09,State Medicaid dental (synthetic),medicaid,30180.00,12503.14,17676.86
+2021-10,Coastal Dental PPO (synthetic),ppo,89280.00,29589.94,59690.06
+2021-10,Summit Dental Plan (synthetic),ppo,74400.00,24658.29,49741.71
+2021-10,Metro Smiles PPO (synthetic),ppo,44640.00,14794.97,29845.03
+2021-10,Fee for service,fee_for_service,59520.00,4931.66,54588.34
+2021-10,State Medicaid dental (synthetic),medicaid,29760.00,12329.14,17430.86
+2021-11,Coastal Dental PPO (synthetic),ppo,89190.00,29560.11,59629.89
+2021-11,Summit Dental Plan (synthetic),ppo,74325.00,24633.43,49691.57
+2021-11,Metro Smiles PPO (synthetic),ppo,44595.00,14780.06,29814.94
+2021-11,Fee for service,fee_for_service,59460.00,4926.69,54533.31
+2021-11,State Medicaid dental (synthetic),medicaid,29730.00,12316.71,17413.29
+2021-12,Coastal Dental PPO (synthetic),ppo,89820.00,29768.91,60051.09
+2021-12,Summit Dental Plan (synthetic),ppo,74850.00,24807.43,50042.57
+2021-12,Metro Smiles PPO (synthetic),ppo,44910.00,14884.46,30025.54
+2021-12,Fee for service,fee_for_service,59880.00,4961.49,54918.51
+2021-12,State Medicaid dental (synthetic),medicaid,29940.00,12403.71,17536.29
+2022-01,Coastal Dental PPO (synthetic),ppo,93873.60,34330.92,59542.68
+2022-01,Summit Dental Plan (synthetic),ppo,78228.00,28609.10,49618.90
+2022-01,Metro Smiles PPO (synthetic),ppo,46936.80,17165.46,29771.34
+2022-01,Fee for service,fee_for_service,62582.40,5721.82,56860.58
+2022-01,State Medicaid dental (synthetic),medicaid,31291.20,14304.55,16986.65
+2022-02,Coastal Dental PPO (synthetic),ppo,95781.60,35028.70,60752.90
+2022-02,Summit Dental Plan (synthetic),ppo,79818.00,29190.58,50627.42
+2022-02,Metro Smiles PPO (synthetic),ppo,47890.80,17514.35,30376.45
+2022-02,Fee for service,fee_for_service,63854.40,5838.12,58016.28
+2022-02,State Medicaid dental (synthetic),medicaid,31927.20,14595.29,17331.91
+2022-03,Coastal Dental PPO (synthetic),ppo,95972.40,35098.48,60873.92
+2022-03,Summit Dental Plan (synthetic),ppo,79977.00,29248.73,50728.27
+2022-03,Metro Smiles PPO (synthetic),ppo,47986.20,17549.24,30436.96
+2022-03,Fee for service,fee_for_service,63981.60,5849.75,58131.85
+2022-03,State Medicaid dental (synthetic),medicaid,31990.80,14624.37,17366.43
+2022-04,Coastal Dental PPO (synthetic),ppo,95781.60,35028.70,60752.90
+2022-04,Summit Dental Plan (synthetic),ppo,79818.00,29190.58,50627.42
+2022-04,Metro Smiles PPO (synthetic),ppo,47890.80,17514.35,30376.45
+2022-04,Fee for service,fee_for_service,63854.40,5838.12,58016.28
+2022-04,State Medicaid dental (synthetic),medicaid,31927.20,14595.29,17331.91
+2022-05,Coastal Dental PPO (synthetic),ppo,95972.40,35098.48,60873.92
+2022-05,Summit Dental Plan (synthetic),ppo,79977.00,29248.73,50728.27
+2022-05,Metro Smiles PPO (synthetic),ppo,47986.20,17549.24,30436.96
+2022-05,Fee for service,fee_for_service,63981.60,5849.75,58131.85
+2022-05,State Medicaid dental (synthetic),medicaid,31990.80,14624.37,17366.43
+2022-06,Coastal Dental PPO (synthetic),ppo,96926.40,35447.37,61479.03
+2022-06,Summit Dental Plan (synthetic),ppo,80772.00,29539.47,51232.53
+2022-06,Metro Smiles PPO (synthetic),ppo,48463.20,17723.68,30739.52
+2022-06,Fee for service,fee_for_service,64617.60,5907.89,58709.71
+2022-06,State Medicaid dental (synthetic),medicaid,32308.80,14769.74,17539.06
+2022-07,Coastal Dental PPO (synthetic),ppo,94636.80,34610.03,60026.77
+2022-07,Summit Dental Plan (synthetic),ppo,78864.00,28841.69,50022.31
+2022-07,Metro Smiles PPO (synthetic),ppo,47318.40,17305.01,30013.39
+2022-07,Fee for service,fee_for_service,63091.20,5768.34,57322.86
+2022-07,State Medicaid dental (synthetic),medicaid,31545.60,14420.85,17124.75
+2022-08,Coastal Dental PPO (synthetic),ppo,94923.00,34714.70,60208.30
+2022-08,Summit Dental Plan (synthetic),ppo,79102.50,28928.91,50173.59
+2022-08,Metro Smiles PPO (synthetic),ppo,47461.50,17357.35,30104.15
+2022-08,Fee for service,fee_for_service,63282.00,5785.78,57496.22
+2022-08,State Medicaid dental (synthetic),medicaid,31641.00,14464.46,17176.54
+2022-09,Coastal Dental PPO (synthetic),ppo,95972.40,35098.48,60873.92
+2022-09,Summit Dental Plan (synthetic),ppo,79977.00,29248.73,50728.27
+2022-09,Metro Smiles PPO (synthetic),ppo,47986.20,17549.24,30436.96
+2022-09,Fee for service,fee_for_service,63981.60,5849.75,58131.85
+2022-09,State Medicaid dental (synthetic),medicaid,31990.80,14624.37,17366.43
+2022-10,Coastal Dental PPO (synthetic),ppo,95495.40,34924.03,60571.37
+2022-10,Summit Dental Plan (synthetic),ppo,79579.50,29103.36,50476.14
+2022-10,Metro Smiles PPO (synthetic),ppo,47747.70,17462.02,30285.68
+2022-10,Fee for service,fee_for_service,63663.60,5820.67,57842.93
+2022-10,State Medicaid dental (synthetic),medicaid,31831.80,14551.68,17280.12
+2022-11,Coastal Dental PPO (synthetic),ppo,95495.40,34924.03,60571.37
+2022-11,Summit Dental Plan (synthetic),ppo,79579.50,29103.36,50476.14
+2022-11,Metro Smiles PPO (synthetic),ppo,47747.70,17462.02,30285.68
+2022-11,Fee for service,fee_for_service,63663.60,5820.67,57842.93
+2022-11,State Medicaid dental (synthetic),medicaid,31831.80,14551.68,17280.12
+2022-12,Coastal Dental PPO (synthetic),ppo,96831.00,35412.48,61418.52
+2022-12,Summit Dental Plan (synthetic),ppo,80692.50,29510.40,51182.10
+2022-12,Metro Smiles PPO (synthetic),ppo,48415.50,17706.24,30709.26
+2022-12,Fee for service,fee_for_service,64554.00,5902.08,58651.92
+2022-12,State Medicaid dental (synthetic),medicaid,32277.00,14755.20,17521.80
+2023-01,Coastal Dental PPO (synthetic),ppo,99607.14,39842.86,59764.28
+2023-01,Summit Dental Plan (synthetic),ppo,83005.95,33202.38,49803.57
+2023-01,Metro Smiles PPO (synthetic),ppo,49803.57,19921.43,29882.14
+2023-01,Fee for service,fee_for_service,66404.76,6640.48,59764.28
+2023-01,State Medicaid dental (synthetic),medicaid,33202.38,16601.19,16601.19
+2023-02,Coastal Dental PPO (synthetic),ppo,100315.01,40126.00,60189.01
+2023-02,Summit Dental Plan (synthetic),ppo,83595.84,33438.34,50157.50
+2023-02,Metro Smiles PPO (synthetic),ppo,50157.50,20063.00,30094.50
+2023-02,Fee for service,fee_for_service,66876.67,6687.67,60189.00
+2023-02,State Medicaid dental (synthetic),medicaid,33438.34,16719.17,16719.17
+2023-03,Coastal Dental PPO (synthetic),ppo,99910.51,39964.20,59946.31
+2023-03,Summit Dental Plan (synthetic),ppo,83258.76,33303.50,49955.26
+2023-03,Metro Smiles PPO (synthetic),ppo,49955.26,19982.10,29973.16
+2023-03,Fee for service,fee_for_service,66607.01,6660.70,59946.31
+2023-03,State Medicaid dental (synthetic),medicaid,33303.50,16651.75,16651.75
+2023-04,Coastal Dental PPO (synthetic),ppo,102438.61,40975.44,61463.17
+2023-04,Summit Dental Plan (synthetic),ppo,85365.51,34146.20,51219.31
+2023-04,Metro Smiles PPO (synthetic),ppo,51219.31,20487.72,30731.59
+2023-04,Fee for service,fee_for_service,68292.41,6829.24,61463.17
+2023-04,State Medicaid dental (synthetic),medicaid,34146.20,17073.10,17073.10
+2023-05,Coastal Dental PPO (synthetic),ppo,101932.99,40773.20,61159.79
+2023-05,Summit Dental Plan (synthetic),ppo,84944.16,33977.66,50966.50
+2023-05,Metro Smiles PPO (synthetic),ppo,50966.50,20386.60,30579.90
+2023-05,Fee for service,fee_for_service,67955.33,6795.53,61159.80
+2023-05,State Medicaid dental (synthetic),medicaid,33977.66,16988.83,16988.83
+2023-06,Coastal Dental PPO (synthetic),ppo,100517.26,40206.90,60310.36
+2023-06,Summit Dental Plan (synthetic),ppo,83764.38,33505.75,50258.63
+2023-06,Metro Smiles PPO (synthetic),ppo,50258.63,20103.45,30155.18
+2023-06,Fee for service,fee_for_service,67011.50,6701.15,60310.35
+2023-06,State Medicaid dental (synthetic),medicaid,33505.75,16752.88,16752.87
+2023-07,Coastal Dental PPO (synthetic),ppo,101629.62,40651.85,60977.77
+2023-07,Summit Dental Plan (synthetic),ppo,84691.35,33876.54,50814.81
+2023-07,Metro Smiles PPO (synthetic),ppo,50814.81,20325.92,30488.89
+2023-07,Fee for service,fee_for_service,67753.08,6775.31,60977.77
+2023-07,State Medicaid dental (synthetic),medicaid,33876.54,16938.27,16938.27
+2023-08,Coastal Dental PPO (synthetic),ppo,99910.51,39964.20,59946.31
+2023-08,Summit Dental Plan (synthetic),ppo,83258.76,33303.50,49955.26
+2023-08,Metro Smiles PPO (synthetic),ppo,49955.26,19982.10,29973.16
+2023-08,Fee for service,fee_for_service,66607.01,6660.70,59946.31
+2023-08,State Medicaid dental (synthetic),medicaid,33303.50,16651.75,16651.75
+2023-09,Coastal Dental PPO (synthetic),ppo,99404.89,39761.96,59642.93
+2023-09,Summit Dental Plan (synthetic),ppo,82837.41,33134.96,49702.45
+2023-09,Metro Smiles PPO (synthetic),ppo,49702.45,19880.98,29821.47
+2023-09,Fee for service,fee_for_service,66269.93,6626.99,59642.94
+2023-09,State Medicaid dental (synthetic),medicaid,33134.96,16567.48,16567.48
+2023-10,Coastal Dental PPO (synthetic),ppo,100011.64,40004.66,60006.98
+2023-10,Summit Dental Plan (synthetic),ppo,83343.03,33337.21,50005.82
+2023-10,Metro Smiles PPO (synthetic),ppo,50005.82,20002.33,30003.49
+2023-10,Fee for service,fee_for_service,66674.42,6667.44,60006.98
+2023-10,State Medicaid dental (synthetic),medicaid,33337.21,16668.61,16668.60
+2023-11,Coastal Dental PPO (synthetic),ppo,101225.12,40490.05,60735.07
+2023-11,Summit Dental Plan (synthetic),ppo,84354.27,33741.71,50612.56
+2023-11,Metro Smiles PPO (synthetic),ppo,50612.56,20245.02,30367.54
+2023-11,Fee for service,fee_for_service,67483.42,6748.34,60735.08
+2023-11,State Medicaid dental (synthetic),medicaid,33741.71,16870.86,16870.85
+2023-12,Coastal Dental PPO (synthetic),ppo,102843.11,41137.24,61705.87
+2023-12,Summit Dental Plan (synthetic),ppo,85702.59,34281.04,51421.55
+2023-12,Metro Smiles PPO (synthetic),ppo,51421.55,20568.62,30852.93
+2023-12,Fee for service,fee_for_service,68562.07,6856.21,61705.86
+2023-12,State Medicaid dental (synthetic),medicaid,34281.04,17140.52,17140.52
+2024-01,Coastal Dental PPO (synthetic),ppo,107513.01,46691.36,60821.65
+2024-01,Summit Dental Plan (synthetic),ppo,89594.18,38909.47,50684.71
+2024-01,Metro Smiles PPO (synthetic),ppo,53756.51,23345.68,30410.83
+2024-01,Fee for service,fee_for_service,71675.34,7781.89,63893.45
+2024-01,State Medicaid dental (synthetic),medicaid,35837.67,19454.74,16382.93
+2024-02,Coastal Dental PPO (synthetic),ppo,107191.44,46551.71,60639.73
+2024-02,Summit Dental Plan (synthetic),ppo,89326.20,38793.09,50533.11
+2024-02,Metro Smiles PPO (synthetic),ppo,53595.72,23275.86,30319.86
+2024-02,Fee for service,fee_for_service,71460.96,7758.62,63702.34
+2024-02,State Medicaid dental (synthetic),medicaid,35730.48,19396.55,16333.93
+2024-03,Coastal Dental PPO (synthetic),ppo,108156.16,46970.68,61185.48
+2024-03,Summit Dental Plan (synthetic),ppo,90130.14,39142.23,50987.91
+2024-03,Metro Smiles PPO (synthetic),ppo,54078.08,23485.34,30592.74
+2024-03,Fee for service,fee_for_service,72104.11,7828.45,64275.66
+2024-03,State Medicaid dental (synthetic),medicaid,36052.05,19571.11,16480.94
+2024-04,Coastal Dental PPO (synthetic),ppo,107084.25,46505.16,60579.09
+2024-04,Summit Dental Plan (synthetic),ppo,89236.88,38754.30,50482.58
+2024-04,Metro Smiles PPO (synthetic),ppo,53542.13,23252.58,30289.55
+2024-04,Fee for service,fee_for_service,71389.50,7750.86,63638.64
+2024-04,State Medicaid dental (synthetic),medicaid,35694.75,19377.15,16317.60
+2024-05,Coastal Dental PPO (synthetic),ppo,107620.21,46737.92,60882.29
+2024-05,Summit Dental Plan (synthetic),ppo,89683.51,38948.27,50735.24
+2024-05,Metro Smiles PPO (synthetic),ppo,53810.10,23368.96,30441.14
+2024-05,Fee for service,fee_for_service,71746.80,7789.65,63957.15
+2024-05,State Medicaid dental (synthetic),medicaid,35873.40,19474.13,16399.27
+2024-06,Coastal Dental PPO (synthetic),ppo,107620.21,46737.92,60882.29
+2024-06,Summit Dental Plan (synthetic),ppo,89683.51,38948.27,50735.24
+2024-06,Metro Smiles PPO (synthetic),ppo,53810.10,23368.96,30441.14
+2024-06,Fee for service,fee_for_service,71746.80,7789.65,63957.15
+2024-06,State Medicaid dental (synthetic),medicaid,35873.40,19474.13,16399.27
+2024-07,Coastal Dental PPO (synthetic),ppo,108584.93,47156.88,61428.05
+2024-07,Summit Dental Plan (synthetic),ppo,90487.44,39297.40,51190.04
+2024-07,Metro Smiles PPO (synthetic),ppo,54292.46,23578.44,30714.02
+2024-07,Fee for service,fee_for_service,72389.95,7859.48,64530.47
+2024-07,State Medicaid dental (synthetic),medicaid,36194.98,19648.70,16546.28
+2024-08,Coastal Dental PPO (synthetic),ppo,107191.44,46551.71,60639.73
+2024-08,Summit Dental Plan (synthetic),ppo,89326.20,38793.09,50533.11
+2024-08,Metro Smiles PPO (synthetic),ppo,53595.72,23275.86,30319.86
+2024-08,Fee for service,fee_for_service,71460.96,7758.62,63702.34
+2024-08,State Medicaid dental (synthetic),medicaid,35730.48,19396.55,16333.93
+2024-09,Coastal Dental PPO (synthetic),ppo,108692.12,47203.43,61488.69
+2024-09,Summit Dental Plan (synthetic),ppo,90576.77,39336.20,51240.57
+2024-09,Metro Smiles PPO (synthetic),ppo,54346.06,23601.72,30744.34
+2024-09,Fee for service,fee_for_service,72461.41,7867.24,64594.17
+2024-09,State Medicaid dental (synthetic),medicaid,36230.71,19668.10,16562.61
+2024-10,Coastal Dental PPO (synthetic),ppo,107084.25,46505.16,60579.09
+2024-10,Summit Dental Plan (synthetic),ppo,89236.88,38754.30,50482.58
+2024-10,Metro Smiles PPO (synthetic),ppo,53542.13,23252.58,30289.55
+2024-10,Fee for service,fee_for_service,71389.50,7750.86,63638.64
+2024-10,State Medicaid dental (synthetic),medicaid,35694.75,19377.15,16317.60
+2024-11,Coastal Dental PPO (synthetic),ppo,108906.50,47296.54,61609.96
+2024-11,Summit Dental Plan (synthetic),ppo,90755.42,39413.78,51341.64
+2024-11,Metro Smiles PPO (synthetic),ppo,54453.25,23648.27,30804.98
+2024-11,Fee for service,fee_for_service,72604.34,7882.76,64721.58
+2024-11,State Medicaid dental (synthetic),medicaid,36302.17,19706.89,16595.28
+2024-12,Coastal Dental PPO (synthetic),ppo,105261.99,45713.78,59548.21
+2024-12,Summit Dental Plan (synthetic),ppo,87718.33,38094.82,49623.51
+2024-12,Metro Smiles PPO (synthetic),ppo,52631.00,22856.89,29774.11
+2024-12,Fee for service,fee_for_service,70174.66,7618.96,62555.70
+2024-12,State Medicaid dental (synthetic),medicaid,35087.33,19047.41,16039.92
+2025-01,Coastal Dental PPO (synthetic),ppo,115895.39,54305.27,61590.12
+2025-01,Summit Dental Plan (synthetic),ppo,96579.49,45254.39,51325.10
+2025-01,Metro Smiles PPO (synthetic),ppo,57947.69,27152.63,30795.06
+2025-01,Fee for service,fee_for_service,77263.59,9050.88,68212.71
+2025-01,State Medicaid dental (synthetic),medicaid,38631.80,22627.20,16004.60
+2025-02,Coastal Dental PPO (synthetic),ppo,115668.14,54198.79,61469.35
+2025-02,Summit Dental Plan (synthetic),ppo,96390.12,45165.66,51224.46
+2025-02,Metro Smiles PPO (synthetic),ppo,57834.07,27099.39,30734.68
+2025-02,Fee for service,fee_for_service,77112.09,9033.13,68078.96
+2025-02,State Medicaid dental (synthetic),medicaid,38556.05,22582.83,15973.22
+2025-03,Coastal Dental PPO (synthetic),ppo,115100.03,53932.59,61167.44
+2025-03,Summit Dental Plan (synthetic),ppo,95916.69,44943.82,50972.87
+2025-03,Metro Smiles PPO (synthetic),ppo,57550.01,26966.29,30583.72
+2025-03,Fee for service,fee_for_service,76733.35,8988.76,67744.59
+2025-03,State Medicaid dental (synthetic),medicaid,38366.68,22471.91,15894.77
+2025-04,Coastal Dental PPO (synthetic),ppo,115554.52,54145.55,61408.97
+2025-04,Summit Dental Plan (synthetic),ppo,96295.43,45121.29,51174.14
+2025-04,Metro Smiles PPO (synthetic),ppo,57777.26,27072.77,30704.49
+2025-04,Fee for service,fee_for_service,77036.34,9024.26,68012.08
+2025-04,State Medicaid dental (synthetic),medicaid,38518.17,22560.64,15957.53
+2025-05,Coastal Dental PPO (synthetic),ppo,111350.47,52175.65,59174.82
+2025-05,Summit Dental Plan (synthetic),ppo,92792.06,43479.71,49312.35
+2025-05,Metro Smiles PPO (synthetic),ppo,55675.23,26087.82,29587.41
+2025-05,Fee for service,fee_for_service,74233.65,8695.94,65537.71
+2025-05,State Medicaid dental (synthetic),medicaid,37116.82,21739.85,15376.97
+2025-06,Coastal Dental PPO (synthetic),ppo,111577.71,52282.13,59295.58
+2025-06,Summit Dental Plan (synthetic),ppo,92981.43,43568.44,49412.99
+2025-06,Metro Smiles PPO (synthetic),ppo,55788.86,26141.07,29647.79
+2025-06,Fee for service,fee_for_service,74385.14,8713.69,65671.45
+2025-06,State Medicaid dental (synthetic),medicaid,37192.57,21784.22,15408.35
+2025-07,Coastal Dental PPO (synthetic),ppo,112373.07,52654.81,59718.26
+2025-07,Summit Dental Plan (synthetic),ppo,93644.23,43879.01,49765.22
+2025-07,Metro Smiles PPO (synthetic),ppo,56186.54,26327.41,29859.13
+2025-07,Fee for service,fee_for_service,74915.38,8775.80,66139.58
+2025-07,State Medicaid dental (synthetic),medicaid,37457.69,21939.50,15518.19
+2025-08,Coastal Dental PPO (synthetic),ppo,111577.71,52282.13,59295.58
+2025-08,Summit Dental Plan (synthetic),ppo,92981.43,43568.44,49412.99
+2025-08,Metro Smiles PPO (synthetic),ppo,55788.86,26141.07,29647.79
+2025-08,Fee for service,fee_for_service,74385.14,8713.69,65671.45
+2025-08,State Medicaid dental (synthetic),medicaid,37192.57,21784.22,15408.35
+2025-09,Coastal Dental PPO (synthetic),ppo,115100.03,53932.59,61167.44
+2025-09,Summit Dental Plan (synthetic),ppo,95916.69,44943.82,50972.87
+2025-09,Metro Smiles PPO (synthetic),ppo,57550.01,26966.29,30583.72
+2025-09,Fee for service,fee_for_service,76733.35,8988.76,67744.59
+2025-09,State Medicaid dental (synthetic),medicaid,38366.68,22471.91,15894.77
+2025-10,Coastal Dental PPO (synthetic),ppo,115213.65,53985.82,61227.83
+2025-10,Summit Dental Plan (synthetic),ppo,96011.37,44988.18,51023.19
+2025-10,Metro Smiles PPO (synthetic),ppo,57606.82,26992.91,30613.91
+2025-10,Fee for service,fee_for_service,76809.10,8997.64,67811.46
+2025-10,State Medicaid dental (synthetic),medicaid,38404.55,22494.09,15910.46
+2025-11,Coastal Dental PPO (synthetic),ppo,114531.91,53666.38,60865.53
+2025-11,Summit Dental Plan (synthetic),ppo,95443.26,44721.98,50721.28
+2025-11,Metro Smiles PPO (synthetic),ppo,57265.95,26833.19,30432.76
+2025-11,Fee for service,fee_for_service,76354.61,8944.40,67410.21
+2025-11,State Medicaid dental (synthetic),medicaid,38177.30,22360.99,15816.31
+2025-12,Coastal Dental PPO (synthetic),ppo,112827.57,52867.78,59959.79
+2025-12,Summit Dental Plan (synthetic),ppo,94022.97,44056.48,49966.49
+2025-12,Metro Smiles PPO (synthetic),ppo,56413.78,26433.89,29979.89
+2025-12,Fee for service,fee_for_service,75218.38,8811.30,66407.08
+2025-12,State Medicaid dental (synthetic),medicaid,37609.19,22028.24,15580.95
+2026-01,Coastal Dental PPO (synthetic),ppo,120801.62,57984.78,62816.84
+2026-01,Summit Dental Plan (synthetic),ppo,100668.02,48320.65,52347.37
+2026-01,Metro Smiles PPO (synthetic),ppo,60400.81,28992.39,31408.42
+2026-01,Fee for service,fee_for_service,80534.42,9664.13,70870.29
+2026-01,State Medicaid dental (synthetic),medicaid,40267.21,24160.33,16106.88
+2026-02,Coastal Dental PPO (synthetic),ppo,122246.91,58678.52,63568.39
+2026-02,Summit Dental Plan (synthetic),ppo,101872.42,48898.76,52973.66
+2026-02,Metro Smiles PPO (synthetic),ppo,61123.45,29339.26,31784.19
+2026-02,Fee for service,fee_for_service,81497.94,9779.75,71718.19
+2026-02,State Medicaid dental (synthetic),medicaid,40748.97,24449.38,16299.59
+2026-03,Coastal Dental PPO (synthetic),ppo,118513.26,56886.36,61626.90
+2026-03,Summit Dental Plan (synthetic),ppo,98761.05,47405.30,51355.75
+2026-03,Metro Smiles PPO (synthetic),ppo,59256.63,28443.18,30813.45
+2026-03,Fee for service,fee_for_service,79008.84,9481.06,69527.78
+2026-03,State Medicaid dental (synthetic),medicaid,39504.42,23702.65,15801.77
+2026-04,Coastal Dental PPO (synthetic),ppo,118513.26,56886.36,61626.90
+2026-04,Summit Dental Plan (synthetic),ppo,98761.05,47405.30,51355.75
+2026-04,Metro Smiles PPO (synthetic),ppo,59256.63,28443.18,30813.45
+2026-04,Fee for service,fee_for_service,79008.84,9481.06,69527.78
+2026-04,State Medicaid dental (synthetic),medicaid,39504.42,23702.65,15801.77
+2026-05,Coastal Dental PPO (synthetic),ppo,118874.58,57059.80,61814.78
+2026-05,Summit Dental Plan (synthetic),ppo,99062.15,47549.83,51512.32
+2026-05,Metro Smiles PPO (synthetic),ppo,59437.29,28529.90,30907.39
+2026-05,Fee for service,fee_for_service,79249.72,9509.97,69739.75
+2026-05,State Medicaid dental (synthetic),medicaid,39624.86,23774.92,15849.94
+2026-06,Coastal Dental PPO (synthetic),ppo,121765.15,58447.27,63317.88
+2026-06,Summit Dental Plan (synthetic),ppo,101470.96,48706.06,52764.90
+2026-06,Metro Smiles PPO (synthetic),ppo,60882.57,29223.63,31658.94
+2026-06,Fee for service,fee_for_service,81176.76,9741.21,71435.55
+2026-06,State Medicaid dental (synthetic),medicaid,40588.38,24353.03,16235.35
+2026-07,Coastal Dental PPO (synthetic),ppo,118151.94,56712.93,61439.01
+2026-07,Summit Dental Plan (synthetic),ppo,98459.95,47260.78,51199.17
+2026-07,Metro Smiles PPO (synthetic),ppo,59075.97,28356.47,30719.50
+2026-07,Fee for service,fee_for_service,78767.96,9452.16,69315.80
+2026-07,State Medicaid dental (synthetic),medicaid,39383.98,23630.39,15753.59
+2026-08,Coastal Dental PPO (synthetic),ppo,122246.91,58678.52,63568.39
+2026-08,Summit Dental Plan (synthetic),ppo,101872.42,48898.76,52973.66
+2026-08,Metro Smiles PPO (synthetic),ppo,61123.45,29339.26,31784.19
+2026-08,Fee for service,fee_for_service,81497.94,9779.75,71718.19
+2026-08,State Medicaid dental (synthetic),medicaid,40748.97,24449.38,16299.59
+2026-09,Coastal Dental PPO (synthetic),ppo,122246.91,58678.52,63568.39
+2026-09,Summit Dental Plan (synthetic),ppo,101872.42,48898.76,52973.66
+2026-09,Metro Smiles PPO (synthetic),ppo,61123.45,29339.26,31784.19
+2026-09,Fee for service,fee_for_service,81497.94,9779.75,71718.19
+2026-09,State Medicaid dental (synthetic),medicaid,40748.97,24449.38,16299.59

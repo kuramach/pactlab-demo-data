@@ -1,0 +1,7 @@
+provider_ref,provider_role,site,started_on,retention_instrument,instrument_ends_on
+D-01,owner,Site 1,2009-03-01,equity; earnout,2029-12-31
+D-02,associate,Site 2,2019-06-01,none,
+D-03,associate,Site 4,2021-01-15,employment_agreement,2028-06-30
+H-01,hygienist,Site 1,2015-04-01,employment_agreement,
+H-02,hygienist,Site 2,2018-09-01,employment_agreement,
+H-03,hygienist,Site 4,2022-02-01,employment_agreement,

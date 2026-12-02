@@ -1,0 +1,28 @@
+doc_id,title,file,data_class,as_of
+SC-001,"Invoice lines, Oct 2024 – Sep 2026",invoice-lines.csv,Financial,2026-09-30
+SC-002,Visits and revenue by site and pseudonymous provider,patient-volume.csv,Financial,2026-09-30
+SC-003,Equipment with acquisition dates and useful lives,equipment-schedule.csv,Financial,2026-09-30
+SC-004,Share of visits billed at the highest complexity code,coding-summary.csv,Financial,2026-09-30
+SC-005,"Remittances by month and payer: claims, denials, charges billed, cash collected and receivables at month end",remittances.csv,Financial,2026-09-30
+SC-006,"Collections and direct costs by month, service line and pseudonymous provider, from the schedule and billing exports",service-lines.csv,Financial,2026-09-30
+SC-007,"Collections by clinician and month, pseudonymous, from the practice-management system, January 2021 to September 2026",clinician-collections.csv,Financial,2026-09-30
+SC-008,"Visits by referral source and month, from the schedule export",referrals.csv,Financial,2026-09-30
+SC-009,Credentialing register: a licence per pseudonymous provider,credentialing-register.csv,Financial,2026-09-30
+SC-010,Payer contract and enrolment register,payer-contracts.csv,Financial,2026-09-30
+SC-011,"Profit and loss by fiscal year, FY2021 to FY2025",pnl.csv,Financial,2026-09-30
+SC-012,"Gross production by month, site and pseudonymous provider (owner dentist, associates, hygienists), January 2021 to September 2026",dental-production.csv,Financial,2026-09-30
+SC-013,"Gross production, write-offs and adjustments, and collections by month and payer or plan, January 2021 to September 2026",dental-collections.csv,Financial,2026-09-30
+SC-014,"Active patients, new patients, hygiene recall and reappointment and operatories by month and site (counts only), January 2021 to September 2026",dental-patient-base.csv,Financial,2026-09-30
+SC-015,"Associate register: each dentist and hygienist by pseudonymous reference, start date and retention instrument (never the pay terms)",dental-associates.csv,Financial,2026-09-30
+SC-016,"Malpractice cover and dental board standing for each dentist, as the certificates and the board lookups record them",dental-compliance.csv,Financial,2026-09-30
+SC-017,"Ownership regime by state, as counsel's memo states it: lay ownership, what only the dentist-owned practice may hold, fee splitting",ownership-regime.csv,Financial,2026-09-30
+SC-018,"Structure register: which entity, the services company or the dentist-owned practice, holds each asset, contract, staff group and flow",structure-register.csv,Financial,2026-09-30
+SC-019,Coding and billing policy,documents/01-coding-policy.pdf,Business,2026-09-30
+SC-020,"Confidential information memorandum, with the owner, the closing date and a days-in-AR claim",documents/02-confidential-information-memorandum.pdf,Business,2026-09-30
+SC-021,Lease of the flagship clinic at 12 Harbour Street,documents/03-lease-harbour-street.pdf,Business,2026-09-30
+SC-022,"Primary-source verification of every provider's licence, by pseudonymous reference",documents/04-licence-verification.pdf,Business,2026-09-30
+SC-023,Dental services agreement between the services company and the dentist-owned practice,documents/05-dental-services-agreement.pdf,Business,2026-09-30
+SC-024,"Counsel's memo on who may own the practice, what it must hold and fee splitting (the ownership regime register's source)",documents/06-ownership-regime-memo.pdf,Business,2026-09-30
+SC-025,"Malpractice certificates for each dentist, by pseudonymous reference",documents/07-malpractice-certificates.pdf,Business,2026-09-30
+SC-026,"Dental board lookups for each dentist, by pseudonymous reference",documents/08-dental-board-lookups.pdf,Business,2026-09-30
+SC-027,"Every CSV extract in this folder as one paged PDF, so findings can cite a page",documents/99-data-room-extracts.pdf,Financial,2026-09-30
