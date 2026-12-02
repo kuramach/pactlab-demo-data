@@ -1,0 +1,11 @@
+item_ref,item,kind,held_by,state,fee_basis,term_ends_on,notes
+S-001,Ownership of the dental practice,ownership,licensed,England (synthetic),,,"Owned by D-01, a licensed dentist"
+S-002,Patient records,patient_records,licensed,England (synthetic),,,Services agreement §2.1
+S-003,Diagnosis and treatment planning,clinical_decisions,licensed,England (synthetic),,,Services agreement §2.2
+S-004,Dentists and hygienists,clinical_staff,licensed,England (synthetic),,,Employed by the practice
+S-005,PPO plan and Medicaid participation agreements,payer_contract,licensed,England (synthetic),,,In the practice's name
+S-006,"Front-desk, billing and office staff",non_clinical_staff,management,England (synthetic),,,Services agreement §3.1
+S-007,"Dental equipment and fit-out, three sites",asset,management,England (synthetic),,,Fixed asset register
+S-008,"Premises, 12 Harbour Street (Site 1)",lease,management,England (synthetic),,,Sublet to the practice under the services agreement
+S-009,Collections account,economics,management,England (synthetic),,,Services agreement §4.4
+S-010,Dental services agreement,services_agreement,management,England (synthetic),cost_plus,2030-12-31,Services agreement §4.2
