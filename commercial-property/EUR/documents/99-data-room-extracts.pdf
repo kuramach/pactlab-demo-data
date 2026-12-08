@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R] /Count 5 >>
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R] /Count 6 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
@@ -23,54 +23,65 @@ endobj
 7 0 obj
 << /Length 1454 >>
 stream
-BT /F1 11 Tf 72 740 Td 14 TL (rent-roll.csv  Commercial rent roll with expiries and market rents) Tj T* () Tj T* (tenant | suite | sqft | lease_start | lease_end | monthly_base_rent | monthly_market_rent) Tj T* (Corvane Logistics \(synthetic\) | Unit 1 | 165000 | 2021-07-01 | 2027-06-30 | 74070.65 |) Tj T* (78798.56) Tj T* (Pellham Engineering \(synthetic\) | Unit 2 | 41000 | 2021-07-01 | 2031-03-31 | 21330.65 |) Tj T* (20912.40) Tj T* (Brightwater Analytics \(synthetic\) | Unit 3 | 29000 | 2021-07-01 | 2029-12-31 | 15180.00 |) Tj T* (15180.00) Tj T* (Ashgrove Print \(synthetic\) | Unit 4 | 18000 | 2021-07-01 | 2026-12-31 | 8318.95 | 7702.73) Tj T* (Moorland Medical Supplies \(synthetic\) | Unit 5 | 24000 | 2021-07-01 | 2030-09-30 | 12798.39) Tj T* (| 13194.22) Tj T* (Teal Harbor Software \(synthetic\) | Unit 6 | 16000 | 2021-07-01 | 2028-05-31 | 10132.06 |) Tj T* (10132.06) Tj T* (Northlight Studios \(synthetic\) | Unit 7 | 12000 | 2021-07-01 | 2027-01-31 | 6399.20 |) Tj T* (6094.48) Tj T* (Fernbank Foods \(synthetic\) | Unit 8 | 21000 | 2021-07-01 | 2032-06-30 | 11518.54 | 11634.89) Tj T* (Cinder Path Fitness \(synthetic\) | Unit 9 | 9000 | 2021-07-01 | 2026-11-30 | 5545.97 |) Tj T* (5545.97) Tj T* (Haldon Insurance Brokers \(synthetic\) | Unit 10 | 11000 | 2021-07-01 | 2029-02-28 | 7359.07 |) Tj T* (7359.07) Tj T* (Gullwing Robotics \(synthetic\) | Unit 11 | 15000 | 2023-11-01 | 2033-10-31 | 8003.43 |) Tj T* (8003.43) Tj T* ET
+BT /F1 11 Tf 72 740 Td 14 TL (rent-roll.csv  Commercial rent roll with expiries and market rents) Tj T* () Tj T* (tenant | suite | sqft | lease_start | lease_end | monthly_base_rent | monthly_market_rent) Tj T* (Corvane Logistics \(synthetic\) | Unit 1 | 165000 | 2021-01-01 | 2027-06-30 | 74070.65 |) Tj T* (78798.56) Tj T* (Pellham Engineering \(synthetic\) | Unit 2 | 41000 | 2021-01-01 | 2031-03-31 | 21330.65 |) Tj T* (20912.40) Tj T* (Brightwater Analytics \(synthetic\) | Unit 3 | 29000 | 2021-01-01 | 2029-12-31 | 15180.00 |) Tj T* (15180.00) Tj T* (Ashgrove Print \(synthetic\) | Unit 4 | 18000 | 2021-01-01 | 2026-12-31 | 8318.95 | 7702.73) Tj T* (Moorland Medical Supplies \(synthetic\) | Unit 5 | 24000 | 2021-01-01 | 2030-09-30 | 12798.39) Tj T* (| 13194.22) Tj T* (Teal Harbor Software \(synthetic\) | Unit 6 | 16000 | 2021-01-01 | 2028-05-31 | 10132.06 |) Tj T* (10132.06) Tj T* (Northlight Studios \(synthetic\) | Unit 7 | 12000 | 2021-01-01 | 2027-01-31 | 6399.20 |) Tj T* (6094.48) Tj T* (Fernbank Foods \(synthetic\) | Unit 8 | 21000 | 2021-01-01 | 2032-06-30 | 11518.54 | 11634.89) Tj T* (Cinder Path Fitness \(synthetic\) | Unit 9 | 9000 | 2021-01-01 | 2026-11-30 | 5545.97 |) Tj T* (5545.97) Tj T* (Haldon Insurance Brokers \(synthetic\) | Unit 10 | 11000 | 2021-01-01 | 2029-02-28 | 7359.07 |) Tj T* (7359.07) Tj T* (Gullwing Robotics \(synthetic\) | Unit 11 | 15000 | 2023-11-01 | 2033-10-31 | 8003.43 |) Tj T* (8003.43) Tj T* ET
 endstream
 endobj
 8 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 844 >>
+<< /Length 3320 >>
 stream
-BT /F1 11 Tf 72 740 Td 14 TL (cam-reconciliation.csv  Recoverable expenses against tenant recoveries billed, by year and) Tj T* (category) Tj T* () Tj T* (year | category | expenses | recoveries) Tj T* (2023 | Repairs and maintenance | 138000.00 | 117760.00) Tj T* (2023 | Insurance | 72680.00 | 72680.00) Tj T* (2023 | Security | 53360.00 | 40480.00) Tj T* (2023 | Real estate taxes | 220800.00 | 220800.00) Tj T* (2024 | Repairs and maintenance | 167440.00 | 138920.00) Tj T* (2024 | Insurance | 76360.00 | 76360.00) Tj T* (2024 | Security | 56120.00 | 38640.00) Tj T* (2024 | Real estate taxes | 230000.00 | 230000.00) Tj T* (2025 | Repairs and maintenance | 195040.00 | 157320.00) Tj T* (2025 | Insurance | 80960.00 | 80960.00) Tj T* (2025 | Security | 58880.00 | 37720.00) Tj T* (2025 | Real estate taxes | 239200.00 | 239200.00) Tj T* ET
+BT /F1 11 Tf 72 740 Td 14 TL (occupancy-history.csv  Occupancy history by month: rentable and leased sq ft, base rent) Tj T* (billed and sq ft expired, January 2021 to September 2026) Tj T* () Tj T* (month | rentable_sqft | leased_sqft | base_rent | expired_sqft) Tj T* (2021-01 | 361000 | 346000 | 149638.00 | 0) Tj T* (2021-02 | 361000 | 346000 | 149638.00 | 0) Tj T* (2021-03 | 361000 | 346000 | 149638.00 | 0) Tj T* (2021-04 | 361000 | 346000 | 149638.00 | 0) Tj T* (2021-05 | 361000 | 346000 | 149638.00 | 0) Tj T* (2021-06 | 361000 | 346000 | 149638.00 | 0) Tj T* (2021-07 | 361000 | 346000 | 149638.00 | 0) Tj T* (2021-08 | 361000 | 346000 | 149638.00 | 0) Tj T* (2021-09 | 361000 | 346000 | 149638.00 | 0) Tj T* (2021-10 | 361000 | 346000 | 149638.00 | 0) Tj T* (2021-11 | 361000 | 346000 | 149638.00 | 0) Tj T* (2021-12 | 361000 | 346000 | 149638.00 | 0) Tj T* (2022-01 | 361000 | 346000 | 153529.14 | 0) Tj T* (2022-02 | 361000 | 346000 | 153529.14 | 0) Tj T* (2022-03 | 361000 | 346000 | 153529.14 | 0) Tj T* (2022-04 | 361000 | 346000 | 153529.14 | 0) Tj T* (2022-05 | 361000 | 346000 | 153529.14 | 0) Tj T* (2022-06 | 361000 | 346000 | 153529.14 | 0) Tj T* (2022-07 | 361000 | 346000 | 153529.14 | 0) Tj T* (2022-08 | 361000 | 346000 | 153529.14 | 0) Tj T* (2022-09 | 361000 | 346000 | 153529.14 | 0) Tj T* (2022-10 | 361000 | 346000 | 153529.14 | 0) Tj T* (2022-11 | 361000 | 346000 | 153529.14 | 0) Tj T* (2022-12 | 361000 | 346000 | 153529.14 | 0) Tj T* (2023-01 | 361000 | 346000 | 157533.34 | 0) Tj T* (2023-02 | 361000 | 346000 | 157533.34 | 0) Tj T* (2023-03 | 361000 | 346000 | 157533.34 | 0) Tj T* (2023-04 | 361000 | 346000 | 157533.34 | 0) Tj T* (2023-05 | 361000 | 346000 | 157533.34 | 0) Tj T* (2023-06 | 361000 | 346000 | 157533.34 | 0) Tj T* (2023-07 | 361000 | 346000 | 157533.34 | 0) Tj T* (2023-08 | 361000 | 346000 | 157533.34 | 0) Tj T* (2023-09 | 361000 | 346000 | 157533.34 | 0) Tj T* (2023-10 | 361000 | 346000 | 157533.34 | 0) Tj T* (2023-11 | 361000 | 361000 | 165077.34 | 0) Tj T* (2023-12 | 361000 | 361000 | 165077.34 | 0) Tj T* (2024-01 | 361000 | 361000 | 169197.91 | 0) Tj T* (2024-02 | 361000 | 361000 | 169197.91 | 0) Tj T* (2024-03 | 361000 | 361000 | 169197.91 | 0) Tj T* (2024-04 | 361000 | 361000 | 169197.91 | 0) Tj T* (2024-05 | 361000 | 361000 | 169197.91 | 0) Tj T* (2024-06 | 361000 | 361000 | 169197.91 | 0) Tj T* (2024-07 | 361000 | 361000 | 169197.91 | 0) Tj T* (2024-08 | 361000 | 361000 | 169197.91 | 0) Tj T* (2024-09 | 361000 | 361000 | 169197.91 | 0) Tj T* (2024-10 | 361000 | 361000 | 169197.91 | 0) Tj T* (2024-11 | 361000 | 361000 | 169424.23 | 0) Tj T* (2024-12 | 361000 | 361000 | 169424.23 | 0) Tj T* (2025-01 | 361000 | 361000 | 173664.58 | 0) Tj T* (2025-02 | 361000 | 361000 | 173664.58 | 0) Tj T* (2025-03 | 361000 | 361000 | 173664.58 | 0) Tj T* (2025-04 | 361000 | 361000 | 173664.58 | 0) Tj T* (2025-05 | 361000 | 361000 | 173664.58 | 0) Tj T* (2025-06 | 361000 | 361000 | 173664.58 | 0) Tj T* (2025-07 | 361000 | 361000 | 173664.58 | 0) Tj T* (2025-08 | 361000 | 361000 | 173664.58 | 0) Tj T* (2025-09 | 361000 | 361000 | 173664.58 | 0) Tj T* (2025-10 | 361000 | 361000 | 173664.58 | 0) Tj T* (2025-11 | 361000 | 361000 | 173897.69 | 0) Tj T* (2025-12 | 361000 | 361000 | 173897.69 | 0) Tj T* (& 9 more rows in occupancy-history.csv) Tj T* ET
 endstream
 endobj
 10 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 451 >>
+<< /Length 1269 >>
 stream
-BT /F1 11 Tf 72 740 Td 14 TL (capex-schedule.csv  The sellers capital expenditure schedule: item, element, amount and) Tj T* (status) Tj T* () Tj T* (year | item | category | amount | status) Tj T* (2026 | Rooftop HVAC unit replacement, Buildings A and B | hvac | 386400.00 | committed) Tj T* (2026 | LED lighting retrofit, common areas | electrical | 82800.00 | committed) Tj T* (2027 | Car park resurfacing | paving | 239200.00 | planned) Tj T* ET
+BT /F1 11 Tf 72 740 Td 14 TL (cam-reconciliation.csv  Recoverable expenses against tenant recoveries billed, by year and) Tj T* (category) Tj T* () Tj T* (year | category | expenses | recoveries) Tj T* (2021 | Repairs and maintenance | 101200.00 | 99360.00) Tj T* (2021 | Insurance | 66240.00 | 66240.00) Tj T* (2021 | Security | 47840.00 | 47840.00) Tj T* (2021 | Real estate taxes | 207000.00 | 207000.00) Tj T* (2022 | Repairs and maintenance | 117760.00 | 114540.00) Tj T* (2022 | Insurance | 69000.00 | 69000.00) Tj T* (2022 | Security | 50600.00 | 49680.00) Tj T* (2022 | Real estate taxes | 213440.00 | 213440.00) Tj T* (2023 | Repairs and maintenance | 138000.00 | 117760.00) Tj T* (2023 | Insurance | 72680.00 | 72680.00) Tj T* (2023 | Security | 53360.00 | 40480.00) Tj T* (2023 | Real estate taxes | 220800.00 | 220800.00) Tj T* (2024 | Repairs and maintenance | 167440.00 | 138920.00) Tj T* (2024 | Insurance | 76360.00 | 76360.00) Tj T* (2024 | Security | 56120.00 | 38640.00) Tj T* (2024 | Real estate taxes | 230000.00 | 230000.00) Tj T* (2025 | Repairs and maintenance | 195040.00 | 157320.00) Tj T* (2025 | Insurance | 80960.00 | 80960.00) Tj T* (2025 | Security | 58880.00 | 37720.00) Tj T* (2025 | Real estate taxes | 239200.00 | 239200.00) Tj T* ET
 endstream
 endobj
 12 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 646 >>
+<< /Length 451 >>
 stream
-BT /F1 11 Tf 72 740 Td 14 TL (pnl.csv  Profit and loss by fiscal year, FY2023 to FY2025) Tj T* () Tj T* (Line | FY2023 | FY2024 | FY2025) Tj T* (Base rent revenue | 1881462.88 | 2006104.14 | 2058999.08) Tj T* (Expense recovery revenue | 451720.00 | 483920.00 | 515200.00) Tj T* (Repairs and maintenance | 138000.00 | 167440.00 | 195040.00) Tj T* (Insurance | 72680.00 | 76360.00 | 80960.00) Tj T* (Security | 53360.00 | 56120.00 | 58880.00) Tj T* (Real estate taxes | 220800.00 | 230000.00 | 239200.00) Tj T* (Property management fees | 56443.89 | 60183.12 | 61769.97) Tj T* (General and administrative | 87400.00 | 90160.00 | 92920.00) Tj T* ET
+BT /F1 11 Tf 72 740 Td 14 TL (capex-schedule.csv  The sellers capital expenditure schedule: item, element, amount and) Tj T* (status) Tj T* () Tj T* (year | item | category | amount | status) Tj T* (2026 | Rooftop HVAC unit replacement, Buildings A and B | hvac | 386400.00 | committed) Tj T* (2026 | LED lighting retrofit, common areas | electrical | 82800.00 | committed) Tj T* (2027 | Car park resurfacing | paving | 239200.00 | planned) Tj T* ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 850 >>
+stream
+BT /F1 11 Tf 72 740 Td 14 TL (pnl.csv  Profit and loss by fiscal year, FY2021 to FY2025) Tj T* () Tj T* (Line | FY2021 | FY2022 | FY2023 | FY2024 | FY2025) Tj T* (Base rent revenue | 1795656.00 | 1842349.68 | 1905488.08 | 2030827.56 | 2084441.18) Tj T* (Expense recovery revenue | 420440.00 | 446660.00 | 451720.00 | 483920.00 | 515200.00) Tj T* (Repairs and maintenance | 101200.00 | 117760.00 | 138000.00 | 167440.00 | 195040.00) Tj T* (Insurance | 66240.00 | 69000.00 | 72680.00 | 76360.00 | 80960.00) Tj T* (Security | 47840.00 | 50600.00 | 53360.00 | 56120.00 | 58880.00) Tj T* (Real estate taxes | 207000.00 | 213440.00 | 220800.00 | 230000.00 | 239200.00) Tj T* (Property management fees | 53869.68 | 55270.49 | 57164.64 | 60924.83 | 62533.24) Tj T* (General and administrative | 81880.00 | 84640.00 | 87400.00 | 90160.00 | 92920.00) Tj T* ET
 endstream
 endobj
 xref
-0 14
+0 16
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000141 00000 n 
-0000000211 00000 n 
-0000000337 00000 n 
-0000000618 00000 n 
-0000000744 00000 n 
-0000002250 00000 n 
-0000002376 00000 n 
-0000003271 00000 n 
-0000003399 00000 n 
-0000003902 00000 n 
-0000004030 00000 n 
+0000000148 00000 n 
+0000000218 00000 n 
+0000000344 00000 n 
+0000000625 00000 n 
+0000000751 00000 n 
+0000002257 00000 n 
+0000002383 00000 n 
+0000005755 00000 n 
+0000005883 00000 n 
+0000007205 00000 n 
+0000007333 00000 n 
+0000007836 00000 n 
+0000007964 00000 n 
 trailer
-<< /Size 14 /Root 1 0 R >>
+<< /Size 16 /Root 1 0 R >>
 startxref
-4728
+8866
 %%EOF

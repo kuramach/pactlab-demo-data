@@ -1,0 +1,17 @@
+doc_id,title,file,data_class,as_of
+LF-001,"Invoice lines, Oct 2024 – Sep 2026",invoice-lines.csv,Financial,2026-09-30
+LF-002,"Fees by month, client, fee arrangement and originating partner (pseudonymous): standard value of the time, billed and collected, January 2022 to September 2026",matter-billing.csv,Financial,2026-09-30
+LF-003,"The four offices, their states and lawyers (a count)",office-register.csv,Financial,2026-09-30
+LF-004,"Ownership regime by state, as counsel's memo states it: lay ownership, what only the lawyer-owned practice may hold, fee splitting",ownership-regime.csv,Financial,2026-09-30
+LF-005,"Structure register: which entity, the MSO or the lawyer-owned practice, holds each item, per state; staff as counts, never names",structure-register.csv,Financial,2026-09-30
+LF-006,"Unbilled WIP and receivables by age band at each year end, FY2023 to FY2025",wip-ar-ageing.csv,Financial,2026-09-30
+LF-007,"Panel hourly rates by carrier, year and timekeeper level, 2022 to 2025",panel-rates.csv,Financial,2026-09-30
+LF-008,"Originating partners by pseudonymous reference: age, tenure, what binds them to the platform, bar status and public discipline",partner-register.csv,Financial,2026-09-30
+LF-009,"The conflicts check of the target's clients against the platform's, one row per hit",conflicts-check.csv,Financial,2026-09-30
+LF-010,"Client trust (IOLTA) account three-way reconciliations by month, January 2025 to September 2026; no client is named",trust-reconciliations.csv,Financial,2026-09-30
+LF-011,"Profit and loss by fiscal year, FY2022 to FY2025",pnl.csv,Financial,2026-09-30
+LF-012,"Information memorandum: growth, offices and the retention claim",documents/01-information-memorandum.pdf,Business,2026-09-30
+LF-013,Management services agreement between the MSO and the lawyer-owned practice,documents/02-management-services-agreement.pdf,Business,2026-09-30
+LF-014,"Counsel's memo on who may own the practice, what it must hold and fee splitting in each state (the ownership regime register's source)",documents/04-ownership-regime-memo.pdf,Business,2026-09-30
+LF-015,Malpractice (professional liability) policy declarations,documents/03-professional-liability-policy.pdf,Business,2026-09-30
+LF-016,"Every CSV extract in this folder as one paged PDF, so findings can cite a page",documents/99-data-room-extracts.pdf,Financial,2026-09-30

@@ -1,0 +1,6 @@
+hit_id,checked_on,target_client,platform_client,relation,matter_status,resolution
+CC-101,2026-09-15,Corvid Logistics (synthetic),Harbor Freight Lines (synthetic),adverse,open,unresolved
+CC-102,2026-09-15,Granite Mutual Insurance (synthetic),Granite Mutual Insurance (synthetic),same_party,open,cleared
+CC-103,2026-09-15,Fenwick Property Group (synthetic),Alder Homes (synthetic),adverse,open,waiver
+CC-104,2026-09-15,Tidewater Retail (synthetic),Tidewater Retail (synthetic),same_party,closed,cleared
+CC-105,2026-09-15,Bayline Casualty (synthetic),Kingsmere Assurance (synthetic),related,open,cleared

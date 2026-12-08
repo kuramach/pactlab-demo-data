@@ -1,0 +1,400 @@
+month,client,fee_arrangement,originator,panel,standard_value,billed,collected
+2022-01,Granite Mutual Insurance (synthetic),hourly,O-01,yes,414031.95,385049.71,365797.22
+2022-02,Granite Mutual Insurance (synthetic),hourly,O-01,yes,416100.46,386973.43,367624.76
+2022-03,Granite Mutual Insurance (synthetic),hourly,O-01,yes,413578.91,384628.39,365396.97
+2022-04,Granite Mutual Insurance (synthetic),hourly,O-01,yes,416060.39,386936.16,367589.35
+2022-05,Granite Mutual Insurance (synthetic),hourly,O-01,yes,421942.45,392406.48,372786.16
+2022-06,Granite Mutual Insurance (synthetic),hourly,O-01,yes,420642.33,391197.37,371637.50
+2022-07,Granite Mutual Insurance (synthetic),hourly,O-01,yes,436443.67,405892.61,385597.98
+2022-08,Granite Mutual Insurance (synthetic),hourly,O-01,yes,428290.44,398310.11,378394.60
+2022-09,Granite Mutual Insurance (synthetic),hourly,O-01,yes,431293.66,401103.10,381047.95
+2022-10,Granite Mutual Insurance (synthetic),hourly,O-01,yes,440858.40,409998.31,389498.39
+2022-11,Granite Mutual Insurance (synthetic),hourly,O-01,yes,441748.83,410826.41,390285.09
+2022-12,Granite Mutual Insurance (synthetic),hourly,O-01,yes,445723.26,414522.63,393796.50
+2023-01,Granite Mutual Insurance (synthetic),hourly,O-01,yes,452572.28,409577.91,391146.90
+2023-02,Granite Mutual Insurance (synthetic),hourly,O-01,yes,452533.94,409543.22,391113.78
+2023-03,Granite Mutual Insurance (synthetic),hourly,O-01,yes,462174.85,418268.24,399446.17
+2023-04,Granite Mutual Insurance (synthetic),hourly,O-01,yes,465412.38,421198.20,402244.28
+2023-05,Granite Mutual Insurance (synthetic),hourly,O-01,yes,465868.51,421611.00,402638.51
+2023-06,Granite Mutual Insurance (synthetic),hourly,O-01,yes,461142.54,417334.00,398553.97
+2023-07,Granite Mutual Insurance (synthetic),hourly,O-01,yes,469584.12,424973.63,405849.82
+2023-08,Granite Mutual Insurance (synthetic),hourly,O-01,yes,476683.22,431398.31,411985.39
+2023-09,Granite Mutual Insurance (synthetic),hourly,O-01,yes,476671.80,431387.98,411975.52
+2023-10,Granite Mutual Insurance (synthetic),hourly,O-01,yes,478087.46,432669.15,413199.04
+2023-11,Granite Mutual Insurance (synthetic),hourly,O-01,yes,485799.45,439648.50,419864.32
+2023-12,Granite Mutual Insurance (synthetic),hourly,O-01,yes,480430.95,434790.01,415224.46
+2024-01,Granite Mutual Insurance (synthetic),hourly,O-01,yes,505613.76,444940.11,421803.22
+2024-02,Granite Mutual Insurance (synthetic),hourly,O-01,yes,508140.31,447163.47,423910.97
+2024-03,Granite Mutual Insurance (synthetic),hourly,O-01,yes,506597.64,445805.92,422624.01
+2024-04,Granite Mutual Insurance (synthetic),hourly,O-01,yes,505018.15,444415.97,421306.34
+2024-05,Granite Mutual Insurance (synthetic),hourly,O-01,yes,507015.64,446173.76,422972.72
+2024-06,Granite Mutual Insurance (synthetic),hourly,O-01,yes,509018.93,447936.66,424643.95
+2024-07,Granite Mutual Insurance (synthetic),hourly,O-01,yes,516775.75,454762.66,431115.00
+2024-08,Granite Mutual Insurance (synthetic),hourly,O-01,yes,525658.65,462579.61,438525.47
+2024-09,Granite Mutual Insurance (synthetic),hourly,O-01,yes,530399.05,466751.16,442480.10
+2024-10,Granite Mutual Insurance (synthetic),hourly,O-01,yes,530389.52,466742.78,442472.16
+2024-11,Granite Mutual Insurance (synthetic),hourly,O-01,yes,540529.16,475665.66,450931.05
+2024-12,Granite Mutual Insurance (synthetic),hourly,O-01,yes,528159.08,464779.99,440611.43
+2025-01,Granite Mutual Insurance (synthetic),hourly,O-01,yes,568024.29,482820.65,459645.26
+2025-02,Granite Mutual Insurance (synthetic),hourly,O-01,yes,566355.55,481402.22,458294.91
+2025-03,Granite Mutual Insurance (synthetic),hourly,O-01,yes,565781.29,480914.10,457830.22
+2025-04,Granite Mutual Insurance (synthetic),hourly,O-01,yes,577168.42,490593.16,467044.69
+2025-05,Granite Mutual Insurance (synthetic),hourly,O-01,yes,575462.60,489143.21,465664.34
+2025-06,Granite Mutual Insurance (synthetic),hourly,O-01,yes,575448.82,489131.50,465653.19
+2025-07,Granite Mutual Insurance (synthetic),hourly,O-01,yes,570764.35,485149.70,461862.51
+2025-08,Granite Mutual Insurance (synthetic),hourly,O-01,yes,585298.49,497503.72,473623.54
+2025-09,Granite Mutual Insurance (synthetic),hourly,O-01,yes,592339.61,503488.67,479321.21
+2025-10,Granite Mutual Insurance (synthetic),hourly,O-01,yes,592934.91,503994.67,479802.93
+2025-11,Granite Mutual Insurance (synthetic),hourly,O-01,yes,605422.04,514608.73,489907.51
+2025-12,Granite Mutual Insurance (synthetic),hourly,O-01,yes,610252.32,518714.47,493816.18
+2026-01,Granite Mutual Insurance (synthetic),hourly,O-01,yes,609029.54,511584.81,486005.57
+2026-02,Granite Mutual Insurance (synthetic),hourly,O-01,yes,618816.69,519806.02,493815.72
+2026-03,Granite Mutual Insurance (synthetic),hourly,O-01,yes,607105.17,509968.34,484469.92
+2026-04,Granite Mutual Insurance (synthetic),hourly,O-01,yes,624402.73,524498.29,498273.38
+2026-05,Granite Mutual Insurance (synthetic),hourly,O-01,yes,626900.35,526596.29,500266.48
+2026-06,Granite Mutual Insurance (synthetic),hourly,O-01,yes,637571.39,535559.97,508781.97
+2026-07,Granite Mutual Insurance (synthetic),hourly,O-01,yes,619911.61,520725.75,494689.46
+2026-08,Granite Mutual Insurance (synthetic),hourly,O-01,yes,636980.96,535064.01,508310.81
+2026-09,Granite Mutual Insurance (synthetic),hourly,O-01,yes,629930.95,529142.00,502684.90
+2022-01,Bayline Casualty (synthetic),hourly,O-02,yes,273444.84,254303.70,241588.52
+2022-02,Bayline Casualty (synthetic),hourly,O-02,yes,279486.88,259922.80,246926.66
+2022-03,Bayline Casualty (synthetic),hourly,O-02,yes,282270.74,262511.79,249386.20
+2022-04,Bayline Casualty (synthetic),hourly,O-02,yes,276726.06,257355.24,244487.48
+2022-05,Bayline Casualty (synthetic),hourly,O-02,yes,280626.95,260983.06,247933.91
+2022-06,Bayline Casualty (synthetic),hourly,O-02,yes,285691.68,265693.26,252408.60
+2022-07,Bayline Casualty (synthetic),hourly,O-02,yes,281453.63,261751.88,248664.29
+2022-08,Bayline Casualty (synthetic),hourly,O-02,yes,284568.05,264648.29,251415.88
+2022-09,Bayline Casualty (synthetic),hourly,O-02,yes,289430.81,269170.65,255712.12
+2022-10,Bayline Casualty (synthetic),hourly,O-02,yes,283375.99,263539.67,250362.69
+2022-11,Bayline Casualty (synthetic),hourly,O-02,yes,289721.08,269440.60,255968.57
+2022-12,Bayline Casualty (synthetic),hourly,O-02,yes,286202.61,266168.43,252860.01
+2023-01,Bayline Casualty (synthetic),hourly,O-02,yes,300402.09,271863.89,259630.01
+2023-02,Bayline Casualty (synthetic),hourly,O-02,yes,299167.28,270746.39,258562.80
+2023-03,Bayline Casualty (synthetic),hourly,O-02,yes,306462.10,277348.20,264867.53
+2023-04,Bayline Casualty (synthetic),hourly,O-02,yes,312911.55,283184.95,270441.63
+2023-05,Bayline Casualty (synthetic),hourly,O-02,yes,307058.44,277887.89,265382.93
+2023-06,Bayline Casualty (synthetic),hourly,O-02,yes,306101.09,277021.49,264555.52
+2023-07,Bayline Casualty (synthetic),hourly,O-02,yes,313883.66,284064.71,271281.80
+2023-08,Bayline Casualty (synthetic),hourly,O-02,yes,309785.33,280355.72,267739.71
+2023-09,Bayline Casualty (synthetic),hourly,O-02,yes,320195.24,289776.69,276736.74
+2023-10,Bayline Casualty (synthetic),hourly,O-02,yes,316700.02,286613.52,273715.91
+2023-11,Bayline Casualty (synthetic),hourly,O-02,yes,322125.98,291524.01,278405.43
+2023-12,Bayline Casualty (synthetic),hourly,O-02,yes,319544.48,289187.75,276174.30
+2024-01,Bayline Casualty (synthetic),hourly,O-02,yes,338266.90,297674.87,282195.78
+2024-02,Bayline Casualty (synthetic),hourly,O-02,yes,330899.75,291191.78,276049.81
+2024-03,Bayline Casualty (synthetic),hourly,O-02,yes,331534.70,291750.54,276579.51
+2024-04,Bayline Casualty (synthetic),hourly,O-02,yes,343033.76,301869.71,286172.49
+2024-05,Bayline Casualty (synthetic),hourly,O-02,yes,345433.65,303981.61,288174.57
+2024-06,Bayline Casualty (synthetic),hourly,O-02,yes,337194.48,296731.14,281301.12
+2024-07,Bayline Casualty (synthetic),hourly,O-02,yes,342675.52,301554.46,285873.63
+2024-08,Bayline Casualty (synthetic),hourly,O-02,yes,350993.10,308873.93,292812.49
+2024-09,Bayline Casualty (synthetic),hourly,O-02,yes,349949.51,307955.57,291941.88
+2024-10,Bayline Casualty (synthetic),hourly,O-02,yes,350993.07,308873.90,292812.46
+2024-11,Bayline Casualty (synthetic),hourly,O-02,yes,354869.83,312285.45,296046.61
+2024-12,Bayline Casualty (synthetic),hourly,O-02,yes,353792.48,311337.38,295147.84
+2025-01,Bayline Casualty (synthetic),hourly,O-02,yes,368848.01,313520.81,298471.81
+2025-02,Bayline Casualty (synthetic),hourly,O-02,yes,369567.89,314132.71,299054.34
+2025-03,Bayline Casualty (synthetic),hourly,O-02,yes,382675.99,325274.59,309661.41
+2025-04,Bayline Casualty (synthetic),hourly,O-02,yes,381194.09,324014.98,308462.26
+2025-05,Bayline Casualty (synthetic),hourly,O-02,yes,386901.81,328866.54,313080.95
+2025-06,Bayline Casualty (synthetic),hourly,O-02,yes,385399.81,327589.84,311865.53
+2025-07,Bayline Casualty (synthetic),hourly,O-02,yes,386942.94,328901.50,313114.23
+2025-08,Bayline Casualty (synthetic),hourly,O-02,yes,392747.08,333835.02,317810.94
+2025-09,Bayline Casualty (synthetic),hourly,O-02,yes,388875.34,330544.04,314677.93
+2025-10,Bayline Casualty (synthetic),hourly,O-02,yes,384159.79,326535.82,310862.10
+2025-11,Bayline Casualty (synthetic),hourly,O-02,yes,399071.14,339210.47,322928.37
+2025-12,Bayline Casualty (synthetic),hourly,O-02,yes,402258.19,341919.46,325507.33
+2026-01,Bayline Casualty (synthetic),hourly,O-02,yes,408278.94,342954.31,325806.59
+2026-02,Bayline Casualty (synthetic),hourly,O-02,yes,407481.75,342284.67,325170.44
+2026-03,Bayline Casualty (synthetic),hourly,O-02,yes,413193.00,347082.12,329728.01
+2026-04,Bayline Casualty (synthetic),hourly,O-02,yes,409511.00,343989.24,326789.78
+2026-05,Bayline Casualty (synthetic),hourly,O-02,yes,418992.60,351953.78,334356.09
+2026-06,Bayline Casualty (synthetic),hourly,O-02,yes,416518.31,349875.38,332381.61
+2026-07,Bayline Casualty (synthetic),hourly,O-02,yes,420690.14,353379.72,335710.73
+2026-08,Bayline Casualty (synthetic),hourly,O-02,yes,419428.07,352319.58,334703.60
+2026-09,Bayline Casualty (synthetic),hourly,O-02,yes,427023.21,358699.50,340764.53
+2022-01,Northstar Indemnity (synthetic),hourly,O-01,yes,197518.32,183692.04,174507.44
+2022-02,Northstar Indemnity (synthetic),hourly,O-01,yes,199510.35,185544.63,176267.40
+2022-03,Northstar Indemnity (synthetic),hourly,O-01,yes,201722.12,187601.57,178221.49
+2022-04,Northstar Indemnity (synthetic),hourly,O-01,yes,205586.48,191195.43,181635.66
+2022-05,Northstar Indemnity (synthetic),hourly,O-01,yes,206820.01,192342.61,182725.48
+2022-06,Northstar Indemnity (synthetic),hourly,O-01,yes,207027.85,192535.90,182909.11
+2022-07,Northstar Indemnity (synthetic),hourly,O-01,yes,209309.29,194657.64,184924.76
+2022-08,Northstar Indemnity (synthetic),hourly,O-01,yes,212865.27,197964.70,188066.47
+2022-09,Northstar Indemnity (synthetic),hourly,O-01,yes,209724.99,195044.24,185292.03
+2022-10,Northstar Indemnity (synthetic),hourly,O-01,yes,214369.22,199363.37,189395.20
+2022-11,Northstar Indemnity (synthetic),hourly,O-01,yes,211610.57,196797.83,186957.94
+2022-12,Northstar Indemnity (synthetic),hourly,O-01,yes,212880.24,197978.62,188079.69
+2023-01,Northstar Indemnity (synthetic),hourly,O-01,yes,219630.66,198765.75,189821.29
+2023-02,Northstar Indemnity (synthetic),hourly,O-01,yes,219612.07,198748.92,189805.22
+2023-03,Northstar Indemnity (synthetic),hourly,O-01,yes,223170.41,201969.22,192880.61
+2023-04,Northstar Indemnity (synthetic),hourly,O-01,yes,223607.78,202365.04,193258.61
+2023-05,Northstar Indemnity (synthetic),hourly,O-01,yes,226536.77,205015.78,195790.07
+2023-06,Northstar Indemnity (synthetic),hourly,O-01,yes,225842.88,204387.81,195190.36
+2023-07,Northstar Indemnity (synthetic),hourly,O-01,yes,226050.46,204575.67,195369.76
+2023-08,Northstar Indemnity (synthetic),hourly,O-01,yes,231100.70,209146.13,199734.55
+2023-09,Northstar Indemnity (synthetic),hourly,O-01,yes,236435.62,213974.24,204345.40
+2023-10,Northstar Indemnity (synthetic),hourly,O-01,yes,233181.28,211029.06,201532.75
+2023-11,Northstar Indemnity (synthetic),hourly,O-01,yes,236225.71,213784.27,204163.98
+2023-12,Northstar Indemnity (synthetic),hourly,O-01,yes,238825.37,216136.96,206410.80
+2024-01,Northstar Indemnity (synthetic),hourly,O-01,yes,244882.10,215496.25,204290.45
+2024-02,Northstar Indemnity (synthetic),hourly,O-01,yes,247089.72,217438.95,206132.12
+2024-03,Northstar Indemnity (synthetic),hourly,O-01,yes,251543.24,221358.05,209847.43
+2024-04,Northstar Indemnity (synthetic),hourly,O-01,yes,244584.20,215234.10,204041.93
+2024-05,Northstar Indemnity (synthetic),hourly,O-01,yes,254821.36,224242.80,212582.17
+2024-06,Northstar Indemnity (synthetic),hourly,O-01,yes,255594.10,224922.81,213226.82
+2024-07,Northstar Indemnity (synthetic),hourly,O-01,yes,248506.02,218685.30,207313.66
+2024-08,Northstar Indemnity (synthetic),hourly,O-01,yes,251527.66,221344.34,209834.43
+2024-09,Northstar Indemnity (synthetic),hourly,O-01,yes,255603.13,224930.75,213234.35
+2024-10,Northstar Indemnity (synthetic),hourly,O-01,yes,262041.97,230596.93,218605.89
+2024-11,Northstar Indemnity (synthetic),hourly,O-01,yes,264393.38,232666.17,220567.53
+2024-12,Northstar Indemnity (synthetic),hourly,O-01,yes,259186.53,228084.15,216223.77
+2025-01,Northstar Indemnity (synthetic),hourly,O-01,yes,268855.81,228527.44,217558.12
+2025-02,Northstar Indemnity (synthetic),hourly,O-01,yes,276217.79,234785.12,223515.43
+2025-03,Northstar Indemnity (synthetic),hourly,O-01,yes,272367.15,231512.08,220399.50
+2025-04,Northstar Indemnity (synthetic),hourly,O-01,yes,272616.12,231723.70,220600.96
+2025-05,Northstar Indemnity (synthetic),hourly,O-01,yes,278989.91,237141.42,225758.63
+2025-06,Northstar Indemnity (synthetic),hourly,O-01,yes,284589.21,241900.83,230289.59
+2025-07,Northstar Indemnity (synthetic),hourly,O-01,yes,278680.98,236878.83,225508.65
+2025-08,Northstar Indemnity (synthetic),hourly,O-01,yes,281771.85,239506.07,228009.78
+2025-09,Northstar Indemnity (synthetic),hourly,O-01,yes,286888.01,243854.81,232149.78
+2025-10,Northstar Indemnity (synthetic),hourly,O-01,yes,287747.81,244585.64,232845.53
+2025-11,Northstar Indemnity (synthetic),hourly,O-01,yes,291496.59,247772.10,235879.04
+2025-12,Northstar Indemnity (synthetic),hourly,O-01,yes,286270.45,243329.88,231650.05
+2026-01,Northstar Indemnity (synthetic),hourly,O-01,yes,299404.56,251499.83,238924.84
+2026-02,Northstar Indemnity (synthetic),hourly,O-01,yes,299117.58,251258.77,238695.83
+2026-03,Northstar Indemnity (synthetic),hourly,O-01,yes,301810.54,253520.85,240844.81
+2026-04,Northstar Indemnity (synthetic),hourly,O-01,yes,298500.80,250740.67,238203.64
+2026-05,Northstar Indemnity (synthetic),hourly,O-01,yes,304231.05,255554.08,242776.38
+2026-06,Northstar Indemnity (synthetic),hourly,O-01,yes,304532.25,255807.09,243016.74
+2026-07,Northstar Indemnity (synthetic),hourly,O-01,yes,306359.44,257341.93,244474.83
+2026-08,Northstar Indemnity (synthetic),hourly,O-01,yes,306963.57,257849.40,244956.93
+2026-09,Northstar Indemnity (synthetic),hourly,O-01,yes,306943.21,257832.30,244940.69
+2022-01,Corvid Logistics (synthetic),hourly,O-03,no,128373.24,119387.11,113417.75
+2022-02,Corvid Logistics (synthetic),hourly,O-03,no,130042.09,120939.14,114892.18
+2022-03,Corvid Logistics (synthetic),hourly,O-03,no,126818.89,117941.57,112044.49
+2022-04,Corvid Logistics (synthetic),hourly,O-03,no,131217.53,122032.30,115930.69
+2022-05,Corvid Logistics (synthetic),hourly,O-03,no,130828.55,121670.55,115587.02
+2022-06,Corvid Logistics (synthetic),hourly,O-03,no,131482.03,122278.29,116164.38
+2022-07,Corvid Logistics (synthetic),hourly,O-03,no,134519.53,125103.16,118848.00
+2022-08,Corvid Logistics (synthetic),hourly,O-03,no,131334.72,122141.29,116034.23
+2022-09,Corvid Logistics (synthetic),hourly,O-03,no,131319.55,122127.18,116020.82
+2022-10,Corvid Logistics (synthetic),hourly,O-03,no,132511.46,123235.66,117073.88
+2022-11,Corvid Logistics (synthetic),hourly,O-03,no,135203.17,125738.95,119452.00
+2022-12,Corvid Logistics (synthetic),hourly,O-03,no,138876.41,129155.06,122697.31
+2023-01,Corvid Logistics (synthetic),hourly,O-03,no,143146.38,129547.47,123717.83
+2023-02,Corvid Logistics (synthetic),hourly,O-03,no,139186.19,125963.50,120295.14
+2023-03,Corvid Logistics (synthetic),hourly,O-03,no,140306.48,126977.36,121263.38
+2023-04,Corvid Logistics (synthetic),hourly,O-03,no,141435.19,127998.85,122238.90
+2023-05,Corvid Logistics (synthetic),hourly,O-03,no,146757.24,132815.30,126838.61
+2023-06,Corvid Logistics (synthetic),hourly,O-03,no,147057.09,133086.67,127097.77
+2023-07,Corvid Logistics (synthetic),hourly,O-03,no,147793.40,133753.03,127734.14
+2023-08,Corvid Logistics (synthetic),hourly,O-03,no,145447.99,131630.43,125707.06
+2023-09,Corvid Logistics (synthetic),hourly,O-03,no,148833.25,134694.09,128632.86
+2023-10,Corvid Logistics (synthetic),hourly,O-03,no,151064.43,136713.31,130561.21
+2023-11,Corvid Logistics (synthetic),hourly,O-03,no,148081.79,134014.02,127983.39
+2023-12,Corvid Logistics (synthetic),hourly,O-03,no,149271.23,135090.46,129011.39
+2024-01,Corvid Logistics (synthetic),hourly,O-03,no,153965.92,135490.01,128444.53
+2024-02,Corvid Logistics (synthetic),hourly,O-03,no,155359.56,136716.41,129607.16
+2024-03,Corvid Logistics (synthetic),hourly,O-03,no,157394.58,138507.23,131304.85
+2024-04,Corvid Logistics (synthetic),hourly,O-03,no,155961.49,137246.11,130109.31
+2024-05,Corvid Logistics (synthetic),hourly,O-03,no,161042.92,141717.77,134348.45
+2024-06,Corvid Logistics (synthetic),hourly,O-03,no,163613.23,143979.64,136492.70
+2024-07,Corvid Logistics (synthetic),hourly,O-03,no,162981.23,143423.48,135965.46
+2024-08,Corvid Logistics (synthetic),hourly,O-03,no,164933.14,145141.16,137593.82
+2024-09,Corvid Logistics (synthetic),hourly,O-03,no,165269.49,145437.15,137874.42
+2024-10,Corvid Logistics (synthetic),hourly,O-03,no,162318.16,142839.98,135412.30
+2024-11,Corvid Logistics (synthetic),hourly,O-03,no,163622.63,143987.91,136500.54
+2024-12,Corvid Logistics (synthetic),hourly,O-03,no,163107.95,143535.00,136071.18
+2025-01,Corvid Logistics (synthetic),hourly,O-03,no,176631.45,150136.73,142930.17
+2025-02,Corvid Logistics (synthetic),hourly,O-03,no,174032.88,147927.95,140827.41
+2025-03,Corvid Logistics (synthetic),hourly,O-03,no,174200.81,148070.69,140963.30
+2025-04,Corvid Logistics (synthetic),hourly,O-03,no,178595.80,151806.43,144519.72
+2025-05,Corvid Logistics (synthetic),hourly,O-03,no,178603.20,151812.72,144525.71
+2025-06,Corvid Logistics (synthetic),hourly,O-03,no,181994.35,154695.20,147269.83
+2025-07,Corvid Logistics (synthetic),hourly,O-03,no,182547.84,155165.66,147717.71
+2025-08,Corvid Logistics (synthetic),hourly,O-03,no,177503.62,150878.08,143635.93
+2025-09,Corvid Logistics (synthetic),hourly,O-03,no,178386.99,151628.94,144350.75
+2025-10,Corvid Logistics (synthetic),hourly,O-03,no,184208.73,156577.42,149061.70
+2025-11,Corvid Logistics (synthetic),hourly,O-03,no,181269.44,154079.02,146683.23
+2025-12,Corvid Logistics (synthetic),hourly,O-03,no,187720.49,159562.42,151903.42
+2026-01,Corvid Logistics (synthetic),hourly,O-03,no,186576.49,156724.25,148888.04
+2026-02,Corvid Logistics (synthetic),hourly,O-03,no,189779.35,159414.65,151443.92
+2026-03,Corvid Logistics (synthetic),hourly,O-03,no,192442.32,161651.55,153568.97
+2026-04,Corvid Logistics (synthetic),hourly,O-03,no,191488.50,160850.34,152807.82
+2026-05,Corvid Logistics (synthetic),hourly,O-03,no,193601.57,162625.32,154494.05
+2026-06,Corvid Logistics (synthetic),hourly,O-03,no,197866.99,166208.27,157897.86
+2026-07,Corvid Logistics (synthetic),hourly,O-03,no,192419.04,161631.99,153550.39
+2026-08,Corvid Logistics (synthetic),hourly,O-03,no,198481.62,166724.56,158388.33
+2026-09,Corvid Logistics (synthetic),hourly,O-03,no,198685.00,166895.40,158550.63
+2022-01,Fenwick Property Group (synthetic),flat,O-04,no,81459.22,75757.07,71969.22
+2022-02,Fenwick Property Group (synthetic),flat,O-04,no,81287.77,75597.63,71817.75
+2022-03,Fenwick Property Group (synthetic),flat,O-04,no,81609.45,75896.79,72101.95
+2022-04,Fenwick Property Group (synthetic),flat,O-04,no,82516.71,76740.54,72903.51
+2022-05,Fenwick Property Group (synthetic),flat,O-04,no,82675.72,76888.42,73044.00
+2022-06,Fenwick Property Group (synthetic),flat,O-04,no,85707.49,79707.97,75722.57
+2022-07,Fenwick Property Group (synthetic),flat,O-04,no,85541.49,79553.59,75575.91
+2022-08,Fenwick Property Group (synthetic),flat,O-04,no,86824.61,80746.89,76709.55
+2022-09,Fenwick Property Group (synthetic),flat,O-04,no,87775.85,81631.54,77549.96
+2022-10,Fenwick Property Group (synthetic),flat,O-04,no,87696.49,81557.74,77479.85
+2022-11,Fenwick Property Group (synthetic),flat,O-04,no,87961.41,81804.11,77713.90
+2022-12,Fenwick Property Group (synthetic),flat,O-04,no,86036.01,80013.49,76012.82
+2023-01,Fenwick Property Group (synthetic),flat,O-04,no,92203.81,83444.45,79689.45
+2023-02,Fenwick Property Group (synthetic),flat,O-04,no,91936.99,83202.98,79458.85
+2023-03,Fenwick Property Group (synthetic),flat,O-04,no,92030.29,83287.41,79539.48
+2023-04,Fenwick Property Group (synthetic),flat,O-04,no,90830.42,82201.53,78502.46
+2023-05,Fenwick Property Group (synthetic),flat,O-04,no,92303.07,83534.28,79775.24
+2023-06,Fenwick Property Group (synthetic),flat,O-04,no,94536.71,85555.72,81705.71
+2023-07,Fenwick Property Group (synthetic),flat,O-04,no,95761.12,86663.81,82763.94
+2023-08,Fenwick Property Group (synthetic),flat,O-04,no,92652.25,83850.29,80077.03
+2023-09,Fenwick Property Group (synthetic),flat,O-04,no,95108.44,86073.14,82199.85
+2023-10,Fenwick Property Group (synthetic),flat,O-04,no,94627.67,85638.04,81784.33
+2023-11,Fenwick Property Group (synthetic),flat,O-04,no,94810.81,85803.78,81942.61
+2023-12,Fenwick Property Group (synthetic),flat,O-04,no,96733.94,87544.22,83604.73
+2024-01,Fenwick Property Group (synthetic),flat,O-04,no,100078.97,88069.49,83489.88
+2024-02,Fenwick Property Group (synthetic),flat,O-04,no,100176.05,88154.92,83570.86
+2024-03,Fenwick Property Group (synthetic),flat,O-04,no,102904.05,90555.56,85846.67
+2024-04,Fenwick Property Group (synthetic),flat,O-04,no,102400.67,90112.59,85426.74
+2024-05,Fenwick Property Group (synthetic),flat,O-04,no,103937.60,91465.09,86708.91
+2024-06,Fenwick Property Group (synthetic),flat,O-04,no,104045.64,91560.16,86799.03
+2024-07,Fenwick Property Group (synthetic),flat,O-04,no,105811.01,93113.69,88271.78
+2024-08,Fenwick Property Group (synthetic),flat,O-04,no,104463.07,91927.50,87147.27
+2024-09,Fenwick Property Group (synthetic),flat,O-04,no,103830.02,91370.42,86619.16
+2024-10,Fenwick Property Group (synthetic),flat,O-04,no,104664.23,92104.52,87315.08
+2024-11,Fenwick Property Group (synthetic),flat,O-04,no,106248.45,93498.64,88636.71
+2024-12,Fenwick Property Group (synthetic),flat,O-04,no,108061.69,95094.29,90149.39
+2025-01,Fenwick Property Group (synthetic),flat,O-04,no,111433.66,94718.61,90172.12
+2025-02,Fenwick Property Group (synthetic),flat,O-04,no,112998.19,96048.46,91438.13
+2025-03,Fenwick Property Group (synthetic),flat,O-04,no,110746.95,94134.91,89616.43
+2025-04,Fenwick Property Group (synthetic),flat,O-04,no,114584.91,97397.17,92722.11
+2025-05,Fenwick Property Group (synthetic),flat,O-04,no,115956.52,98563.04,93832.01
+2025-06,Fenwick Property Group (synthetic),flat,O-04,no,114702.33,97496.98,92817.12
+2025-07,Fenwick Property Group (synthetic),flat,O-04,no,117006.01,99455.11,94681.26
+2025-08,Fenwick Property Group (synthetic),flat,O-04,no,114922.06,97683.75,92994.93
+2025-09,Fenwick Property Group (synthetic),flat,O-04,no,117363.27,99758.78,94970.36
+2025-10,Fenwick Property Group (synthetic),flat,O-04,no,118184.94,100457.20,95635.25
+2025-11,Fenwick Property Group (synthetic),flat,O-04,no,117948.58,100256.29,95443.99
+2025-12,Fenwick Property Group (synthetic),flat,O-04,no,118656.26,100857.82,96016.64
+2026-01,Fenwick Property Group (synthetic),flat,O-04,no,120426.15,101157.97,96100.07
+2026-02,Fenwick Property Group (synthetic),flat,O-04,no,124070.89,104219.55,99008.57
+2026-03,Fenwick Property Group (synthetic),flat,O-04,no,120528.23,101243.71,96181.52
+2026-04,Fenwick Property Group (synthetic),flat,O-04,no,122360.40,102782.74,97643.60
+2026-05,Fenwick Property Group (synthetic),flat,O-04,no,126069.67,105898.52,100603.59
+2026-06,Fenwick Property Group (synthetic),flat,O-04,no,125204.90,105172.12,99913.51
+2026-07,Fenwick Property Group (synthetic),flat,O-04,no,127461.60,107067.74,101714.35
+2026-08,Fenwick Property Group (synthetic),flat,O-04,no,123682.90,103893.64,98698.96
+2026-09,Fenwick Property Group (synthetic),flat,O-04,no,126329.46,106116.75,100810.91
+2022-01,Claimant matters (synthetic),contingency,O-05,no,77877.09,72425.69,68804.41
+2022-02,Claimant matters (synthetic),contingency,O-05,no,130940.70,121774.85,115686.11
+2022-03,Claimant matters (synthetic),contingency,O-05,no,141688.84,131770.62,125182.09
+2022-04,Claimant matters (synthetic),contingency,O-05,no,140645.89,130800.68,124260.65
+2022-05,Claimant matters (synthetic),contingency,O-05,no,86596.67,80534.90,76508.16
+2022-06,Claimant matters (synthetic),contingency,O-05,no,100978.20,93909.73,89214.24
+2022-07,Claimant matters (synthetic),contingency,O-05,no,79702.69,74123.50,70417.33
+2022-08,Claimant matters (synthetic),contingency,O-05,no,119529.99,111162.89,105604.75
+2022-09,Claimant matters (synthetic),contingency,O-05,no,106822.63,99345.05,94377.80
+2022-10,Claimant matters (synthetic),contingency,O-05,no,144169.69,134077.81,127373.92
+2022-11,Claimant matters (synthetic),contingency,O-05,no,73504.39,68359.08,64941.13
+2022-12,Claimant matters (synthetic),contingency,O-05,no,148124.46,137755.75,130867.96
+2023-01,Claimant matters (synthetic),contingency,O-05,no,159530.12,144374.76,137877.90
+2023-02,Claimant matters (synthetic),contingency,O-05,no,106060.11,95984.40,91665.10
+2023-03,Claimant matters (synthetic),contingency,O-05,no,98263.43,88928.40,84926.62
+2023-04,Claimant matters (synthetic),contingency,O-05,no,117049.82,105930.09,101163.24
+2023-05,Claimant matters (synthetic),contingency,O-05,no,141995.20,128505.66,122722.91
+2023-06,Claimant matters (synthetic),contingency,O-05,no,106762.09,96619.69,92271.80
+2023-07,Claimant matters (synthetic),contingency,O-05,no,172870.71,156447.99,149407.83
+2023-08,Claimant matters (synthetic),contingency,O-05,no,134492.17,121715.41,116238.22
+2023-09,Claimant matters (synthetic),contingency,O-05,no,152148.17,137694.09,131497.86
+2023-10,Claimant matters (synthetic),contingency,O-05,no,131140.57,118682.22,113341.52
+2023-11,Claimant matters (synthetic),contingency,O-05,no,164236.17,148633.73,141945.21
+2023-12,Claimant matters (synthetic),contingency,O-05,no,117241.55,106103.60,101328.94
+2024-01,Claimant matters (synthetic),contingency,O-05,no,99545.22,87599.79,83044.60
+2024-02,Claimant matters (synthetic),contingency,O-05,no,95712.59,84227.08,79847.27
+2024-03,Claimant matters (synthetic),contingency,O-05,no,183255.64,161264.96,152879.18
+2024-04,Claimant matters (synthetic),contingency,O-05,no,126209.25,111064.14,105288.80
+2024-05,Claimant matters (synthetic),contingency,O-05,no,88288.88,77694.21,73654.11
+2024-06,Claimant matters (synthetic),contingency,O-05,no,152888.99,134542.31,127546.11
+2024-07,Claimant matters (synthetic),contingency,O-05,no,164041.65,144356.65,136850.10
+2024-08,Claimant matters (synthetic),contingency,O-05,no,126065.31,110937.47,105168.72
+2024-09,Claimant matters (synthetic),contingency,O-05,no,144459.16,127124.06,120513.61
+2024-10,Claimant matters (synthetic),contingency,O-05,no,195457.72,172002.79,163058.64
+2024-11,Claimant matters (synthetic),contingency,O-05,no,94065.30,82777.46,78473.03
+2024-12,Claimant matters (synthetic),contingency,O-05,no,163036.69,143472.29,136011.73
+2025-01,Claimant matters (synthetic),contingency,O-05,no,181232.78,154047.86,146653.56
+2025-02,Claimant matters (synthetic),contingency,O-05,no,160370.07,136314.56,129771.46
+2025-03,Claimant matters (synthetic),contingency,O-05,no,132490.76,112617.15,107211.53
+2025-04,Claimant matters (synthetic),contingency,O-05,no,188141.40,159920.19,152244.02
+2025-05,Claimant matters (synthetic),contingency,O-05,no,189270.25,160879.71,153157.48
+2025-06,Claimant matters (synthetic),contingency,O-05,no,167159.53,142085.60,135265.49
+2025-07,Claimant matters (synthetic),contingency,O-05,no,188625.06,160331.30,152635.40
+2025-08,Claimant matters (synthetic),contingency,O-05,no,151217.31,128534.71,122365.04
+2025-09,Claimant matters (synthetic),contingency,O-05,no,121294.85,103100.62,98151.79
+2025-10,Claimant matters (synthetic),contingency,O-05,no,198776.25,168959.81,160849.74
+2025-11,Claimant matters (synthetic),contingency,O-05,no,156476.86,133005.33,126621.07
+2025-12,Claimant matters (synthetic),contingency,O-05,no,102565.93,87181.04,82996.35
+2026-01,Claimant matters (synthetic),contingency,O-05,no,223988.62,188150.44,178742.92
+2026-02,Claimant matters (synthetic),contingency,O-05,no,140589.32,118095.03,112190.28
+2026-03,Claimant matters (synthetic),contingency,O-05,no,174912.93,146926.86,139580.52
+2026-04,Claimant matters (synthetic),contingency,O-05,no,180398.43,151534.68,143957.95
+2026-05,Claimant matters (synthetic),contingency,O-05,no,184455.90,154942.96,147195.81
+2026-06,Claimant matters (synthetic),contingency,O-05,no,106083.31,89109.98,84654.48
+2026-07,Claimant matters (synthetic),contingency,O-05,no,214108.71,179851.32,170858.75
+2026-08,Claimant matters (synthetic),contingency,O-05,no,170127.10,142906.76,135761.42
+2026-09,Claimant matters (synthetic),contingency,O-05,no,180797.14,151869.60,144276.12
+2022-01,Tidewater Retail (synthetic),subscription,O-03,no,45847.58,42638.25,40506.34
+2022-02,Tidewater Retail (synthetic),subscription,O-03,no,46672.84,43405.74,41235.45
+2022-03,Tidewater Retail (synthetic),subscription,O-03,no,45200.22,42036.20,39934.39
+2022-04,Tidewater Retail (synthetic),subscription,O-03,no,47095.40,43798.72,41608.78
+2022-05,Tidewater Retail (synthetic),subscription,O-03,no,46117.68,42889.44,40744.97
+2022-06,Tidewater Retail (synthetic),subscription,O-03,no,47145.70,43845.50,41653.23
+2022-07,Tidewater Retail (synthetic),subscription,O-03,no,47003.42,43713.18,41527.52
+2022-08,Tidewater Retail (synthetic),subscription,O-03,no,47570.58,44240.64,42028.61
+2022-09,Tidewater Retail (synthetic),subscription,O-03,no,47951.61,44595.00,42365.25
+2022-10,Tidewater Retail (synthetic),subscription,O-03,no,48479.81,45086.22,42831.91
+2022-11,Tidewater Retail (synthetic),subscription,O-03,no,48335.23,44951.76,42704.17
+2022-12,Tidewater Retail (synthetic),subscription,O-03,no,49160.66,45719.41,43433.44
+2023-01,Tidewater Retail (synthetic),subscription,O-03,no,49966.38,45219.57,43184.69
+2023-02,Tidewater Retail (synthetic),subscription,O-03,no,49810.59,45078.58,43050.04
+2023-03,Tidewater Retail (synthetic),subscription,O-03,no,50364.08,45579.49,43528.41
+2023-04,Tidewater Retail (synthetic),subscription,O-03,no,50922.41,46084.78,44010.96
+2023-05,Tidewater Retail (synthetic),subscription,O-03,no,52464.84,47480.68,45344.05
+2023-06,Tidewater Retail (synthetic),subscription,O-03,no,51846.39,46920.98,44809.54
+2023-07,Tidewater Retail (synthetic),subscription,O-03,no,51688.06,46777.69,44672.69
+2023-08,Tidewater Retail (synthetic),subscription,O-03,no,53204.99,48150.52,45983.75
+2023-09,Tidewater Retail (synthetic),subscription,O-03,no,52732.45,47722.87,45575.34
+2023-10,Tidewater Retail (synthetic),subscription,O-03,no,53261.25,48201.43,46032.37
+2023-11,Tidewater Retail (synthetic),subscription,O-03,no,52565.83,47572.08,45431.34
+2023-12,Tidewater Retail (synthetic),subscription,O-03,no,53472.38,48392.50,46214.84
+2024-01,Tidewater Retail (synthetic),subscription,O-03,no,56377.81,49612.47,47032.62
+2024-02,Tidewater Retail (synthetic),subscription,O-03,no,55597.42,48925.73,46381.59
+2024-03,Tidewater Retail (synthetic),subscription,O-03,no,56549.97,49763.97,47176.24
+2024-04,Tidewater Retail (synthetic),subscription,O-03,no,57342.11,50461.06,47837.08
+2024-05,Tidewater Retail (synthetic),subscription,O-03,no,56661.14,49861.80,47268.99
+2024-06,Tidewater Retail (synthetic),subscription,O-03,no,56886.53,50060.15,47457.02
+2024-07,Tidewater Retail (synthetic),subscription,O-03,no,57227.85,50360.51,47741.76
+2024-08,Tidewater Retail (synthetic),subscription,O-03,no,56991.44,50152.47,47544.54
+2024-09,Tidewater Retail (synthetic),subscription,O-03,no,57216.75,50350.74,47732.50
+2024-10,Tidewater Retail (synthetic),subscription,O-03,no,58205.47,51220.81,48557.33
+2024-11,Tidewater Retail (synthetic),subscription,O-03,no,59322.06,52203.41,49488.83
+2024-12,Tidewater Retail (synthetic),subscription,O-03,no,59024.80,51941.82,49240.85
+2025-01,Tidewater Retail (synthetic),subscription,O-03,no,61783.89,52516.31,49995.53
+2025-02,Tidewater Retail (synthetic),subscription,O-03,no,62590.13,53201.61,50647.93
+2025-03,Tidewater Retail (synthetic),subscription,O-03,no,62089.40,52775.99,50242.74
+2025-04,Tidewater Retail (synthetic),subscription,O-03,no,62398.96,53039.12,50493.24
+2025-05,Tidewater Retail (synthetic),subscription,O-03,no,62076.59,52765.10,50232.38
+2025-06,Tidewater Retail (synthetic),subscription,O-03,no,64488.20,54814.97,52183.85
+2025-07,Tidewater Retail (synthetic),subscription,O-03,no,64490.49,54816.92,52185.71
+2025-08,Tidewater Retail (synthetic),subscription,O-03,no,63394.15,53885.03,51298.55
+2025-09,Tidewater Retail (synthetic),subscription,O-03,no,64812.55,55090.67,52446.32
+2025-10,Tidewater Retail (synthetic),subscription,O-03,no,65788.82,55920.50,53236.32
+2025-11,Tidewater Retail (synthetic),subscription,O-03,no,66249.22,56311.84,53608.87
+2025-12,Tidewater Retail (synthetic),subscription,O-03,no,65655.93,55807.54,53128.78
+2026-01,Tidewater Retail (synthetic),subscription,O-03,no,68382.69,57441.46,54569.39
+2026-02,Tidewater Retail (synthetic),subscription,O-03,no,67575.40,56763.34,53925.17
+2026-03,Tidewater Retail (synthetic),subscription,O-03,no,66824.04,56132.19,53325.58
+2026-04,Tidewater Retail (synthetic),subscription,O-03,no,67635.71,56814.00,53973.30
+2026-05,Tidewater Retail (synthetic),subscription,O-03,no,69900.98,58716.82,55780.98
+2026-06,Tidewater Retail (synthetic),subscription,O-03,no,70181.81,58952.72,56005.08
+2026-07,Tidewater Retail (synthetic),subscription,O-03,no,69069.57,58018.44,55117.52
+2026-08,Tidewater Retail (synthetic),subscription,O-03,no,68782.83,57777.58,54888.70
+2026-09,Tidewater Retail (synthetic),subscription,O-03,no,70041.96,58835.25,55893.49
