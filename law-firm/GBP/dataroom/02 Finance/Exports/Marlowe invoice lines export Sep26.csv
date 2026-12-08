@@ -1,0 +1,169 @@
+line_id,invoice_id,customer_id,customer_name,subscription_id,price_id,currency,amount,interval,interval_count,period_start,period_end,invoice_status,created
+il_lf_00001,in_lf_202410_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,466742.78,month,1,2024-10-01,2024-11-01,paid,2024-10-01
+il_lf_00002,in_lf_202410_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,308873.90,month,1,2024-10-01,2024-11-01,paid,2024-10-01
+il_lf_00003,in_lf_202410_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,230596.93,month,1,2024-10-01,2024-11-01,paid,2024-10-01
+il_lf_00004,in_lf_202410_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,142839.98,month,1,2024-10-01,2024-11-01,paid,2024-10-01
+il_lf_00005,in_lf_202410_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,92104.52,month,1,2024-10-01,2024-11-01,paid,2024-10-01
+il_lf_00006,in_lf_202410_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,172002.79,month,1,2024-10-01,2024-11-01,paid,2024-10-01
+il_lf_00007,in_lf_202410_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,51220.81,month,1,2024-10-01,2024-11-01,paid,2024-10-01
+il_lf_00008,in_lf_202411_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,475665.66,month,1,2024-11-01,2024-12-01,paid,2024-11-01
+il_lf_00009,in_lf_202411_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,312285.45,month,1,2024-11-01,2024-12-01,paid,2024-11-01
+il_lf_00010,in_lf_202411_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,232666.17,month,1,2024-11-01,2024-12-01,paid,2024-11-01
+il_lf_00011,in_lf_202411_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,143987.91,month,1,2024-11-01,2024-12-01,paid,2024-11-01
+il_lf_00012,in_lf_202411_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,93498.64,month,1,2024-11-01,2024-12-01,paid,2024-11-01
+il_lf_00013,in_lf_202411_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,82777.46,month,1,2024-11-01,2024-12-01,paid,2024-11-01
+il_lf_00014,in_lf_202411_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,52203.41,month,1,2024-11-01,2024-12-01,paid,2024-11-01
+il_lf_00015,in_lf_202412_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,464779.99,month,1,2024-12-01,2025-01-01,paid,2024-12-01
+il_lf_00016,in_lf_202412_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,311337.38,month,1,2024-12-01,2025-01-01,paid,2024-12-01
+il_lf_00017,in_lf_202412_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,228084.15,month,1,2024-12-01,2025-01-01,paid,2024-12-01
+il_lf_00018,in_lf_202412_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,143535.00,month,1,2024-12-01,2025-01-01,paid,2024-12-01
+il_lf_00019,in_lf_202412_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,95094.29,month,1,2024-12-01,2025-01-01,paid,2024-12-01
+il_lf_00020,in_lf_202412_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,143472.29,month,1,2024-12-01,2025-01-01,paid,2024-12-01
+il_lf_00021,in_lf_202412_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,51941.82,month,1,2024-12-01,2025-01-01,paid,2024-12-01
+il_lf_00022,in_lf_202501_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,482820.65,month,1,2025-01-01,2025-02-01,paid,2025-01-01
+il_lf_00023,in_lf_202501_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,313520.81,month,1,2025-01-01,2025-02-01,paid,2025-01-01
+il_lf_00024,in_lf_202501_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,228527.44,month,1,2025-01-01,2025-02-01,paid,2025-01-01
+il_lf_00025,in_lf_202501_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,150136.73,month,1,2025-01-01,2025-02-01,paid,2025-01-01
+il_lf_00026,in_lf_202501_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,94718.61,month,1,2025-01-01,2025-02-01,paid,2025-01-01
+il_lf_00027,in_lf_202501_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,154047.86,month,1,2025-01-01,2025-02-01,paid,2025-01-01
+il_lf_00028,in_lf_202501_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,52516.31,month,1,2025-01-01,2025-02-01,paid,2025-01-01
+il_lf_00029,in_lf_202502_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,481402.22,month,1,2025-02-01,2025-03-01,paid,2025-02-01
+il_lf_00030,in_lf_202502_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,314132.71,month,1,2025-02-01,2025-03-01,paid,2025-02-01
+il_lf_00031,in_lf_202502_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,234785.12,month,1,2025-02-01,2025-03-01,paid,2025-02-01
+il_lf_00032,in_lf_202502_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,147927.95,month,1,2025-02-01,2025-03-01,paid,2025-02-01
+il_lf_00033,in_lf_202502_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,96048.46,month,1,2025-02-01,2025-03-01,paid,2025-02-01
+il_lf_00034,in_lf_202502_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,136314.56,month,1,2025-02-01,2025-03-01,paid,2025-02-01
+il_lf_00035,in_lf_202502_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,53201.61,month,1,2025-02-01,2025-03-01,paid,2025-02-01
+il_lf_00036,in_lf_202503_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,480914.10,month,1,2025-03-01,2025-04-01,paid,2025-03-01
+il_lf_00037,in_lf_202503_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,325274.59,month,1,2025-03-01,2025-04-01,paid,2025-03-01
+il_lf_00038,in_lf_202503_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,231512.08,month,1,2025-03-01,2025-04-01,paid,2025-03-01
+il_lf_00039,in_lf_202503_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,148070.69,month,1,2025-03-01,2025-04-01,paid,2025-03-01
+il_lf_00040,in_lf_202503_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,94134.91,month,1,2025-03-01,2025-04-01,paid,2025-03-01
+il_lf_00041,in_lf_202503_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,112617.15,month,1,2025-03-01,2025-04-01,paid,2025-03-01
+il_lf_00042,in_lf_202503_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,52775.99,month,1,2025-03-01,2025-04-01,paid,2025-03-01
+il_lf_00043,in_lf_202504_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,490593.16,month,1,2025-04-01,2025-05-01,paid,2025-04-01
+il_lf_00044,in_lf_202504_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,324014.98,month,1,2025-04-01,2025-05-01,paid,2025-04-01
+il_lf_00045,in_lf_202504_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,231723.70,month,1,2025-04-01,2025-05-01,paid,2025-04-01
+il_lf_00046,in_lf_202504_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,151806.43,month,1,2025-04-01,2025-05-01,paid,2025-04-01
+il_lf_00047,in_lf_202504_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,97397.17,month,1,2025-04-01,2025-05-01,paid,2025-04-01
+il_lf_00048,in_lf_202504_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,159920.19,month,1,2025-04-01,2025-05-01,paid,2025-04-01
+il_lf_00049,in_lf_202504_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,53039.12,month,1,2025-04-01,2025-05-01,paid,2025-04-01
+il_lf_00050,in_lf_202505_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,489143.21,month,1,2025-05-01,2025-06-01,paid,2025-05-01
+il_lf_00051,in_lf_202505_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,328866.54,month,1,2025-05-01,2025-06-01,paid,2025-05-01
+il_lf_00052,in_lf_202505_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,237141.42,month,1,2025-05-01,2025-06-01,paid,2025-05-01
+il_lf_00053,in_lf_202505_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,151812.72,month,1,2025-05-01,2025-06-01,paid,2025-05-01
+il_lf_00054,in_lf_202505_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,98563.04,month,1,2025-05-01,2025-06-01,paid,2025-05-01
+il_lf_00055,in_lf_202505_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,160879.71,month,1,2025-05-01,2025-06-01,paid,2025-05-01
+il_lf_00056,in_lf_202505_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,52765.10,month,1,2025-05-01,2025-06-01,paid,2025-05-01
+il_lf_00057,in_lf_202506_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,489131.50,month,1,2025-06-01,2025-07-01,paid,2025-06-01
+il_lf_00058,in_lf_202506_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,327589.84,month,1,2025-06-01,2025-07-01,paid,2025-06-01
+il_lf_00059,in_lf_202506_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,241900.83,month,1,2025-06-01,2025-07-01,paid,2025-06-01
+il_lf_00060,in_lf_202506_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,154695.20,month,1,2025-06-01,2025-07-01,paid,2025-06-01
+il_lf_00061,in_lf_202506_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,97496.98,month,1,2025-06-01,2025-07-01,paid,2025-06-01
+il_lf_00062,in_lf_202506_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,142085.60,month,1,2025-06-01,2025-07-01,paid,2025-06-01
+il_lf_00063,in_lf_202506_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,54814.97,month,1,2025-06-01,2025-07-01,paid,2025-06-01
+il_lf_00064,in_lf_202507_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,485149.70,month,1,2025-07-01,2025-08-01,paid,2025-07-01
+il_lf_00065,in_lf_202507_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,328901.50,month,1,2025-07-01,2025-08-01,paid,2025-07-01
+il_lf_00066,in_lf_202507_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,236878.83,month,1,2025-07-01,2025-08-01,paid,2025-07-01
+il_lf_00067,in_lf_202507_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,155165.66,month,1,2025-07-01,2025-08-01,paid,2025-07-01
+il_lf_00068,in_lf_202507_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,99455.11,month,1,2025-07-01,2025-08-01,paid,2025-07-01
+il_lf_00069,in_lf_202507_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,160331.30,month,1,2025-07-01,2025-08-01,paid,2025-07-01
+il_lf_00070,in_lf_202507_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,54816.92,month,1,2025-07-01,2025-08-01,paid,2025-07-01
+il_lf_00071,in_lf_202508_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,497503.72,month,1,2025-08-01,2025-09-01,paid,2025-08-01
+il_lf_00072,in_lf_202508_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,333835.02,month,1,2025-08-01,2025-09-01,paid,2025-08-01
+il_lf_00073,in_lf_202508_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,239506.07,month,1,2025-08-01,2025-09-01,paid,2025-08-01
+il_lf_00074,in_lf_202508_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,150878.08,month,1,2025-08-01,2025-09-01,paid,2025-08-01
+il_lf_00075,in_lf_202508_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,97683.75,month,1,2025-08-01,2025-09-01,paid,2025-08-01
+il_lf_00076,in_lf_202508_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,128534.71,month,1,2025-08-01,2025-09-01,paid,2025-08-01
+il_lf_00077,in_lf_202508_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,53885.03,month,1,2025-08-01,2025-09-01,paid,2025-08-01
+il_lf_00078,in_lf_202509_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,503488.67,month,1,2025-09-01,2025-10-01,paid,2025-09-01
+il_lf_00079,in_lf_202509_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,330544.04,month,1,2025-09-01,2025-10-01,paid,2025-09-01
+il_lf_00080,in_lf_202509_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,243854.81,month,1,2025-09-01,2025-10-01,paid,2025-09-01
+il_lf_00081,in_lf_202509_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,151628.94,month,1,2025-09-01,2025-10-01,paid,2025-09-01
+il_lf_00082,in_lf_202509_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,99758.78,month,1,2025-09-01,2025-10-01,paid,2025-09-01
+il_lf_00083,in_lf_202509_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,103100.62,month,1,2025-09-01,2025-10-01,paid,2025-09-01
+il_lf_00084,in_lf_202509_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,55090.67,month,1,2025-09-01,2025-10-01,paid,2025-09-01
+il_lf_00085,in_lf_202510_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,503994.67,month,1,2025-10-01,2025-11-01,paid,2025-10-01
+il_lf_00086,in_lf_202510_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,326535.82,month,1,2025-10-01,2025-11-01,paid,2025-10-01
+il_lf_00087,in_lf_202510_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,244585.64,month,1,2025-10-01,2025-11-01,paid,2025-10-01
+il_lf_00088,in_lf_202510_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,156577.42,month,1,2025-10-01,2025-11-01,paid,2025-10-01
+il_lf_00089,in_lf_202510_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,100457.20,month,1,2025-10-01,2025-11-01,paid,2025-10-01
+il_lf_00090,in_lf_202510_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,168959.81,month,1,2025-10-01,2025-11-01,paid,2025-10-01
+il_lf_00091,in_lf_202510_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,55920.50,month,1,2025-10-01,2025-11-01,paid,2025-10-01
+il_lf_00092,in_lf_202511_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,514608.73,month,1,2025-11-01,2025-12-01,paid,2025-11-01
+il_lf_00093,in_lf_202511_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,339210.47,month,1,2025-11-01,2025-12-01,paid,2025-11-01
+il_lf_00094,in_lf_202511_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,247772.10,month,1,2025-11-01,2025-12-01,paid,2025-11-01
+il_lf_00095,in_lf_202511_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,154079.02,month,1,2025-11-01,2025-12-01,paid,2025-11-01
+il_lf_00096,in_lf_202511_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,100256.29,month,1,2025-11-01,2025-12-01,paid,2025-11-01
+il_lf_00097,in_lf_202511_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,133005.33,month,1,2025-11-01,2025-12-01,paid,2025-11-01
+il_lf_00098,in_lf_202511_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,56311.84,month,1,2025-11-01,2025-12-01,paid,2025-11-01
+il_lf_00099,in_lf_202512_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,518714.47,month,1,2025-12-01,2026-01-01,paid,2025-12-01
+il_lf_00100,in_lf_202512_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,341919.46,month,1,2025-12-01,2026-01-01,paid,2025-12-01
+il_lf_00101,in_lf_202512_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,243329.88,month,1,2025-12-01,2026-01-01,paid,2025-12-01
+il_lf_00102,in_lf_202512_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,159562.42,month,1,2025-12-01,2026-01-01,paid,2025-12-01
+il_lf_00103,in_lf_202512_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,100857.82,month,1,2025-12-01,2026-01-01,paid,2025-12-01
+il_lf_00104,in_lf_202512_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,87181.04,month,1,2025-12-01,2026-01-01,paid,2025-12-01
+il_lf_00105,in_lf_202512_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,55807.54,month,1,2025-12-01,2026-01-01,paid,2025-12-01
+il_lf_00106,in_lf_202601_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,511584.81,month,1,2026-01-01,2026-02-01,paid,2026-01-01
+il_lf_00107,in_lf_202601_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,342954.31,month,1,2026-01-01,2026-02-01,paid,2026-01-01
+il_lf_00108,in_lf_202601_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,251499.83,month,1,2026-01-01,2026-02-01,paid,2026-01-01
+il_lf_00109,in_lf_202601_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,156724.25,month,1,2026-01-01,2026-02-01,paid,2026-01-01
+il_lf_00110,in_lf_202601_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,101157.97,month,1,2026-01-01,2026-02-01,paid,2026-01-01
+il_lf_00111,in_lf_202601_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,188150.44,month,1,2026-01-01,2026-02-01,paid,2026-01-01
+il_lf_00112,in_lf_202601_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,57441.46,month,1,2026-01-01,2026-02-01,paid,2026-01-01
+il_lf_00113,in_lf_202602_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,519806.02,month,1,2026-02-01,2026-03-01,paid,2026-02-01
+il_lf_00114,in_lf_202602_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,342284.67,month,1,2026-02-01,2026-03-01,paid,2026-02-01
+il_lf_00115,in_lf_202602_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,251258.77,month,1,2026-02-01,2026-03-01,paid,2026-02-01
+il_lf_00116,in_lf_202602_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,159414.65,month,1,2026-02-01,2026-03-01,paid,2026-02-01
+il_lf_00117,in_lf_202602_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,104219.55,month,1,2026-02-01,2026-03-01,paid,2026-02-01
+il_lf_00118,in_lf_202602_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,118095.03,month,1,2026-02-01,2026-03-01,paid,2026-02-01
+il_lf_00119,in_lf_202602_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,56763.34,month,1,2026-02-01,2026-03-01,paid,2026-02-01
+il_lf_00120,in_lf_202603_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,509968.34,month,1,2026-03-01,2026-04-01,paid,2026-03-01
+il_lf_00121,in_lf_202603_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,347082.12,month,1,2026-03-01,2026-04-01,paid,2026-03-01
+il_lf_00122,in_lf_202603_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,253520.85,month,1,2026-03-01,2026-04-01,paid,2026-03-01
+il_lf_00123,in_lf_202603_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,161651.55,month,1,2026-03-01,2026-04-01,paid,2026-03-01
+il_lf_00124,in_lf_202603_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,101243.71,month,1,2026-03-01,2026-04-01,paid,2026-03-01
+il_lf_00125,in_lf_202603_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,146926.86,month,1,2026-03-01,2026-04-01,paid,2026-03-01
+il_lf_00126,in_lf_202603_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,56132.19,month,1,2026-03-01,2026-04-01,paid,2026-03-01
+il_lf_00127,in_lf_202604_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,524498.29,month,1,2026-04-01,2026-05-01,paid,2026-04-01
+il_lf_00128,in_lf_202604_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,343989.24,month,1,2026-04-01,2026-05-01,paid,2026-04-01
+il_lf_00129,in_lf_202604_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,250740.67,month,1,2026-04-01,2026-05-01,paid,2026-04-01
+il_lf_00130,in_lf_202604_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,160850.34,month,1,2026-04-01,2026-05-01,paid,2026-04-01
+il_lf_00131,in_lf_202604_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,102782.74,month,1,2026-04-01,2026-05-01,paid,2026-04-01
+il_lf_00132,in_lf_202604_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,151534.68,month,1,2026-04-01,2026-05-01,paid,2026-04-01
+il_lf_00133,in_lf_202604_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,56814.00,month,1,2026-04-01,2026-05-01,paid,2026-04-01
+il_lf_00134,in_lf_202605_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,526596.29,month,1,2026-05-01,2026-06-01,paid,2026-05-01
+il_lf_00135,in_lf_202605_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,351953.78,month,1,2026-05-01,2026-06-01,paid,2026-05-01
+il_lf_00136,in_lf_202605_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,255554.08,month,1,2026-05-01,2026-06-01,paid,2026-05-01
+il_lf_00137,in_lf_202605_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,162625.32,month,1,2026-05-01,2026-06-01,paid,2026-05-01
+il_lf_00138,in_lf_202605_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,105898.52,month,1,2026-05-01,2026-06-01,paid,2026-05-01
+il_lf_00139,in_lf_202605_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,154942.96,month,1,2026-05-01,2026-06-01,paid,2026-05-01
+il_lf_00140,in_lf_202605_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,58716.82,month,1,2026-05-01,2026-06-01,paid,2026-05-01
+il_lf_00141,in_lf_202606_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,535559.97,month,1,2026-06-01,2026-07-01,paid,2026-06-01
+il_lf_00142,in_lf_202606_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,349875.38,month,1,2026-06-01,2026-07-01,paid,2026-06-01
+il_lf_00143,in_lf_202606_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,255807.09,month,1,2026-06-01,2026-07-01,paid,2026-06-01
+il_lf_00144,in_lf_202606_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,166208.27,month,1,2026-06-01,2026-07-01,paid,2026-06-01
+il_lf_00145,in_lf_202606_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,105172.12,month,1,2026-06-01,2026-07-01,paid,2026-06-01
+il_lf_00146,in_lf_202606_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,89109.98,month,1,2026-06-01,2026-07-01,paid,2026-06-01
+il_lf_00147,in_lf_202606_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,58952.72,month,1,2026-06-01,2026-07-01,paid,2026-06-01
+il_lf_00148,in_lf_202607_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,520725.75,month,1,2026-07-01,2026-08-01,paid,2026-07-01
+il_lf_00149,in_lf_202607_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,353379.72,month,1,2026-07-01,2026-08-01,paid,2026-07-01
+il_lf_00150,in_lf_202607_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,257341.93,month,1,2026-07-01,2026-08-01,paid,2026-07-01
+il_lf_00151,in_lf_202607_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,161631.99,month,1,2026-07-01,2026-08-01,paid,2026-07-01
+il_lf_00152,in_lf_202607_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,107067.74,month,1,2026-07-01,2026-08-01,paid,2026-07-01
+il_lf_00153,in_lf_202607_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,179851.32,month,1,2026-07-01,2026-08-01,paid,2026-07-01
+il_lf_00154,in_lf_202607_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,58018.44,month,1,2026-07-01,2026-08-01,paid,2026-07-01
+il_lf_00155,in_lf_202608_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,535064.01,month,1,2026-08-01,2026-09-01,paid,2026-08-01
+il_lf_00156,in_lf_202608_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,352319.58,month,1,2026-08-01,2026-09-01,paid,2026-08-01
+il_lf_00157,in_lf_202608_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,257849.40,month,1,2026-08-01,2026-09-01,paid,2026-08-01
+il_lf_00158,in_lf_202608_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,166724.56,month,1,2026-08-01,2026-09-01,paid,2026-08-01
+il_lf_00159,in_lf_202608_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,103893.64,month,1,2026-08-01,2026-09-01,paid,2026-08-01
+il_lf_00160,in_lf_202608_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,142906.76,month,1,2026-08-01,2026-09-01,paid,2026-08-01
+il_lf_00161,in_lf_202608_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,57777.58,month,1,2026-08-01,2026-09-01,paid,2026-08-01
+il_lf_00162,in_lf_202609_-001,lf-cli-001,Granite Mutual Insurance (synthetic),sub_lf-cli-001,price_lf_matter_m,GBP,529142.00,month,1,2026-09-01,2026-10-01,paid,2026-09-01
+il_lf_00163,in_lf_202609_-002,lf-cli-002,Bayline Casualty (synthetic),sub_lf-cli-002,price_lf_matter_m,GBP,358699.50,month,1,2026-09-01,2026-10-01,paid,2026-09-01
+il_lf_00164,in_lf_202609_-003,lf-cli-003,Northstar Indemnity (synthetic),sub_lf-cli-003,price_lf_matter_m,GBP,257832.30,month,1,2026-09-01,2026-10-01,paid,2026-09-01
+il_lf_00165,in_lf_202609_-004,lf-cli-004,Corvid Logistics (synthetic),sub_lf-cli-004,price_lf_matter_m,GBP,166895.40,month,1,2026-09-01,2026-10-01,paid,2026-09-01
+il_lf_00166,in_lf_202609_-005,lf-cli-005,Fenwick Property Group (synthetic),sub_lf-cli-005,price_lf_matter_m,GBP,106116.75,month,1,2026-09-01,2026-10-01,paid,2026-09-01
+il_lf_00167,in_lf_202609_-006,lf-cli-006,Claimant matters (synthetic),sub_lf-cli-006,price_lf_matter_m,GBP,151869.60,month,1,2026-09-01,2026-10-01,paid,2026-09-01
+il_lf_00168,in_lf_202609_-007,lf-cli-007,Tidewater Retail (synthetic),sub_lf-cli-007,price_lf_matter_m,GBP,58835.25,month,1,2026-09-01,2026-10-01,paid,2026-09-01

@@ -9,7 +9,7 @@ Based in Columbus, Ohio, United States; reports in USD. Data runs October 2024 t
 
 - Download this whole folder (on GitHub: **Code → Download ZIP** at the top of the repository, then unzip).
 - Sign in to Pactlab. The steps take about 15 minutes.
-- You upload **4 CSV files** and **16 PDFs**. Nothing else.
+- You upload **5 CSV files** and **16 PDFs**. Nothing else.
 - **Never upload the `.md` files** in `documents/`. They are the text each PDF is built from; Pactlab reads the PDFs.
 - `vdr-index.csv` is for reference only (how a data room would list these files). Do not upload it.
 - Text in **bold** below is a button, tab or option exactly as Pactlab shows it.
@@ -60,8 +60,9 @@ Open the **Sources** tab and scroll to **Industry data**. Upload these files one
 | # | Click | Choose the file | Then | Button should read |
 |---|---|---|---|---|
 | 1 | **Upload commercial rent roll** | `rent-roll.csv` | **Upload and map columns** → **Check every row** | **Import 11 rows** |
-| 2 | **Upload cam reconciliation** | `cam-reconciliation.csv` | **Upload and map columns** → **Check every row** | **Import 12 rows** |
+| 2 | **Upload cam reconciliation** | `cam-reconciliation.csv` | **Upload and map columns** → **Check every row** | **Import 20 rows** |
 | 3 | **Upload capex schedule** | `capex-schedule.csv` | **Upload and map columns** → **Check every row** | **Import 3 rows** |
+| 4 | **Upload occupancy history** | `occupancy-history.csv` | **Upload and map columns** → **Check every row** | **Import 69 rows** |
 
 **You should see** after each import: "… imported … Industry checks ran on them". Some findings may already appear as drafts; that is expected.
 
@@ -94,11 +95,11 @@ Open the **Documents** tab. Under **Upload a document**, upload each PDF from th
 
 Open the **Sources** tab, scroll to **Industry data** and click **Upload profit and loss (p&l)**.
 
-1. Choose `pnl.csv` → **Upload and map columns**. Pactlab reads the three years across the columns (FY2023 to FY2025).
+1. Choose `pnl.csv` → **Upload and map columns**. Pactlab reads the five years across the columns (FY2021 to FY2025).
 2. Say what each line is: the two lines ending in *revenue* are **Revenue**, and the rest are **Operating expenses**.
-3. **Check every row**, then **Import 24 rows**.
+3. **Check every row**, then **Import 40 rows**.
 
-**You should see:** the import succeed. **Finances** shows the three years side by side with the recovery ratio, and asks the seller for FY2021 and FY2022.
+**You should see:** the import succeed. **Finances** shows the five years side by side with occupancy, rent per sq ft, lease expiries and the recovery ratio.
 
 ## Step 6 — Run the checks and review the findings
 
@@ -109,13 +110,13 @@ Open the **Sources** tab, scroll to **Industry data** and click **Upload profit 
    2. **Recognized environmental condition** — `documents/01-phase-i-environmental-site-assessment.pdf` page 2 — former dry cleaner at Unit 9; Phase II recommended.
    3. **CAM recoveries below expenses** — `cam-reconciliation.csv` — repairs and security recover less than they cost in 2025.
    4. **Below-market anchor rent** — Corvane pays about 6% below market rent in `rent-roll.csv` — the deepest discount on the rent roll, on the largest lease.
-   5. **Rent roll overstates rent against the leases: 2 tenants** — `rent-roll.csv` against `documents/03-lease-unit-02.pdf` and `documents/03-lease-unit-03.pdf` — Pellham Engineering (synthetic) by USD 1,103.88 a month and Brightwater Analytics (synthetic) by USD 1,500.00 a month; the FY2025 statements in `pnl.csv` carry the leases’ rent, USD 2,238,042.
+   5. **Rent roll overstates rent against the leases: 2 tenants** — `rent-roll.csv` against `documents/03-lease-unit-02.pdf` and `documents/03-lease-unit-03.pdf` — Pellham Engineering (synthetic) by USD 1,103.88 a month and Brightwater Analytics (synthetic) by USD 1,500.00 a month; the FY2025 statements in `pnl.csv` carry the leases’ rent, USD 2,265,697.
    6. **NNN recoveries short of the leases in every year, 2023–2025** — `cam-reconciliation.csv` against the leases’ proportionate shares (100% triple net) — 2023: USD 36,000 short, 2024: USD 50,000 short, 2025: USD 64,000 short. A single year looks like timing; three in a row is a leak.
    7. **Landlord obligations the buyer inherits: tenant improvements, leasing commissions and committed capex** — the unpaid tenant improvements on Unit 2, the Gullwing leasing commission and the committed lines of `capex-schedule.csv`: USD 754,000 in all, priced as a credit at closing.
    8. **Rent cliff: Corvane Logistics (synthetic) (41.0% of rent) expires in year 1 of the hold** — `rent-roll.csv` and `documents/03-lease-unit-01.pdf` — the largest tenant ends on 30 June 2027, six months after the 31 December 2026 closing in `documents/05-offering-memorandum.pdf`.
    9. **Roof work flagged by the condition report is not in the seller’s capex schedule** — `documents/04-property-condition-assessment.pdf` — roof replacement within two years at USD 1,850,000; `capex-schedule.csv` has no roof line. Priced as remediation.
-   10. **P&L trend, 2023–2025** — every imported year side by side: revenue, growth, margins and the repairs, taxes and insurance ratios.
-   11. **Repairs and maintenance growing faster than revenue, 2023–2025** — repairs and maintenance rise from 5.9% to 7.6% of revenue — FY2025 alone looks ordinary.
+   10. **P&L trend, 2021–2025** — every imported year side by side: revenue, growth, margins and the repairs, taxes and insurance ratios.
+   11. **Repairs and maintenance growing faster than revenue, 2021–2025** — repairs and maintenance rise from 4.6% to 7.5% of revenue — FY2025 alone looks ordinary.
 
 3. Open each finding, read the quoted evidence, then click **Accept**, **Reject** or **Ask for support**. A person decides; Pactlab only drafts.
 
@@ -222,9 +223,10 @@ On **Bidders**, **Offers side by side** sets the two offers next to each other �
 |---|---|---|
 | `invoice-lines.csv` | 264 revenue lines, one per tenant base-rent charge per month | **Yes** — billing export step |
 | `rent-roll.csv` | Commercial rent roll with expiries and market rents (11 rows) | **Yes** — industry data step |
-| `cam-reconciliation.csv` | Recoverable expenses against tenant recoveries billed, by year and category (12 rows) | **Yes** — industry data step |
+| `occupancy-history.csv` | Occupancy history by month: rentable and leased sq ft, base rent billed and sq ft expired, January 2021 to September 2026 (69 rows) | **Yes** — industry data step |
+| `cam-reconciliation.csv` | Recoverable expenses against tenant recoveries billed, by year and category (20 rows) | **Yes** — industry data step |
 | `capex-schedule.csv` | The seller’s capital expenditure schedule: item, element, amount and status (3 rows) | **Yes** — industry data step |
-| `pnl.csv` | Profit and loss by fiscal year, FY2023 to FY2025 (8 lines) | **Yes** — P&L step |
+| `pnl.csv` | Profit and loss by fiscal year, FY2021 to FY2025 (8 lines) | **Yes** — P&L step |
 | `documents/03-lease-unit-01.pdf` | Lease for Unit 1: term, rent, escalation and recoveries | **Yes** — documents step |
 | `documents/03-lease-unit-02.pdf` | Lease for Unit 2: term, rent, escalation and recoveries | **Yes** — documents step |
 | `documents/03-lease-unit-03.pdf` | Lease for Unit 3: term, rent, escalation and recoveries | **Yes** — documents step |
@@ -249,7 +251,7 @@ On **Bidders**, **Offers side by side** sets the two offers next to each other �
 
 - Tenants are businesses; the rent roll is lease data, never people data.
 - The eleven leases in `documents/` are what the rent roll is checked against: initial rent, escalation, term and each tenant’s proportionate share of recoverable expenses.
-- `pnl.csv` and `cam-reconciliation.csv` hold FY2023–FY2025, read side by side on **Finances**; Pactlab asks the seller for FY2021 and FY2022.
+- `pnl.csv`, `cam-reconciliation.csv` and `occupancy-history.csv` hold FY2021–FY2025 (the occupancy history runs on to September 2026), read side by side on **Finances**: occupancy FY2021 95.8%, FY2022 95.8%, FY2023 96.5%, FY2024 100.0%, FY2025 100.0% (Unit 11 empty until November 2023), base rent per leased sq ft and lease expiries by year, and the recovery ratio.
 - Diligence support only: the pack reconciles documents and arithmetic. It never values the property.
 
 ## Intake test — hand over the whole data room
@@ -268,6 +270,7 @@ Use it to check that Pactlab sorts files on its own and asks only when unsure.
 |---|---|---|
 | `02 Finance/Exports/Quayside cam reconciliation export Sep26.csv` | CAM reconciliation |  |
 | `02 Finance/Exports/Quayside invoice lines export Sep26.csv` | Invoice lines |  |
+| `02 Finance/Exports/Quayside occupancy and rent history export Sep26.csv` | Occupancy and rent history |  |
 | `02 Finance/Mgmt accounts FY26 - Quayside.md` | Income statement (P&L) | Revenue matches the invoice lines for Oct 2025 – Sep 2026. |
 | `02 Finance/Offering memorandum.pdf` | Other |  |
 | `02 Finance/Phase i environmental site assessment.pdf` | Other |  |

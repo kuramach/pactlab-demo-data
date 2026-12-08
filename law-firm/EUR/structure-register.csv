@@ -1,0 +1,17 @@
+item_ref,item,kind,held_by,state,fee_basis,term_ends_on,annual_amount,headcount,notes
+S-001,Ownership of the practice,ownership,licensed,CA,,,,,"Marlowe Ashby Law Corporation, owned by its lawyer shareholders"
+S-002,Legal fee revenue - Los Angeles,legal_fees,licensed,CA,,,9660547.48,,
+S-003,Legal fee revenue - Sacramento,legal_fees,licensed,CA,,,3732484.25,,
+S-004,Legal fee revenue - Phoenix,legal_fees,management,AZ,,,5708505.33,,Billed by the MSO under its alternative business structure licence
+S-005,Legal fee revenue - Salt Lake City,legal_fees,licensed,UT,,,2854252.66,,
+S-006,Partners and associate attorneys - California,lawyer_staff,licensed,CA,,,,74,Los Angeles and Sacramento
+S-007,Partners and associate attorneys - Phoenix,lawyer_staff,licensed,AZ,,,,34,
+S-008,Partners and associate attorneys - Salt Lake City,lawyer_staff,licensed,UT,,,,16,
+S-009,Contract litigation attorneys - Los Angeles,lawyer_staff,management,CA,,,,6,Engaged by the MSO
+S-010,Paralegals and legal assistants,nonlawyer_staff,management,CA,,,,41,Employed by the MSO for all four offices
+S-011,"Finance, IT and HR staff",nonlawyer_staff,management,CA,,,,18,Employed by the MSO for all four offices
+S-012,Client trust account IOLTA-1,client_trust_account,licensed,CA,,,,,
+S-013,Client files,client_files,licensed,CA,,,,,
+S-014,Office leases,lease,management,CA,,,1334000.00,,All four offices
+S-015,Practice-management and billing system,technology,management,CA,,,349600.00,,
+S-016,Management services agreement,services_agreement,management,CA,percent_of_collections,,6674560.08,,MSA §4.1: 32% of collected legal fees

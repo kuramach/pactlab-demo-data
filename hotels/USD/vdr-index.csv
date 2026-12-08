@@ -1,6 +1,6 @@
 doc_id,title,file,data_class,as_of
 H-001,"Invoice lines, Oct 2024 – Sep 2026",invoice-lines.csv,Financial,2026-09-30
-H-002,Monthly operating history from the property-management system,operating-history.csv,Financial,2026-09-30
+H-002,"Monthly operating history from the property-management system, January 2021 to September 2026",operating-history.csv,Financial,2026-09-30
 H-003,"STR benchmark report against the competitive set, by month",str-benchmark.csv,Financial,2026-09-30
 H-004,"Agreements register: the franchise and management agreements’ term, fees and early-termination penalty",agreements-register.csv,Financial,2026-09-30
 H-005,"The brand’s property improvement plan: items, estimated cost and due dates",pip-schedule.csv,Financial,2026-09-30

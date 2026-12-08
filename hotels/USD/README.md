@@ -59,7 +59,7 @@ Open the **Sources** tab and scroll to **Industry data**. Upload these files one
 
 | # | Click | Choose the file | Then | Button should read |
 |---|---|---|---|---|
-| 1 | **Upload operating history** | `operating-history.csv` | **Upload and map columns** → **Check every row** | **Import 24 rows** |
+| 1 | **Upload operating history** | `operating-history.csv` | **Upload and map columns** → **Check every row** | **Import 69 rows** |
 | 2 | **Upload str benchmark** | `str-benchmark.csv` | **Upload and map columns** → **Check every row** | **Import 12 rows** |
 | 3 | **Upload franchise and management agreements** | `agreements-register.csv` | **Upload and map columns** → **Check every row** | **Import 2 rows** |
 | 4 | **Upload property improvement plan (pip) items** | `pip-schedule.csv` | **Upload and map columns** → **Check every row** | **Import 4 rows** |
@@ -93,7 +93,7 @@ Open the **Sources** tab, scroll to **Industry data** and click **Upload profit 
 ## Step 6 — Run the checks and review the findings
 
 1. Open the **Findings** tab → **Run hotels & hospitality checks**.
-2. **You should see exactly these 12 findings** (running the checks again adds nothing):
+2. **You should see exactly these 13 findings** (running the checks again adds nothing):
 
    1. **Brand PIP required on change of ownership** — `documents/01-franchise-agreement.pdf` page 2, clause 16.4 — PIP estimated at USD 3,600,000. Price as remediation or escrow.
    2. **RevPAR trailing the competitive set** — in `str-benchmark.csv` the hotel's RevPAR trails the competitive set by about 1% in October 2025, widening to about 5% by September 2026.
@@ -107,6 +107,7 @@ Open the **Sources** tab, scroll to **Industry data** and click **Upload profit 
    10. **Management agreement terms survive a sale: Coastline Hospitality Management (synthetic)** — `documents/02-management-contract.pdf` clause 14.1 — the operator's right of first offer binds any purchaser.
    11. **Brand fees growing faster than rooms revenue, 2021–2025** — `pnl.csv` — franchise and brand fees rise from 7.5% to 9.9% of rooms revenue. FY2025 alone looks ordinary.
    12. **P&L trend, 2021–2025** — every imported year side by side: revenue, growth, margins and the rooms, food and beverage, utilities and repairs ratios.
+   13. **Occupancy falling every year, FY2021–FY2025** — `operating-history.csv` by calendar year — occupancy falls FY2021 71.6%, FY2022 70.3%, FY2023 69.1%, FY2024 67.2%, FY2025 65.9% while ADR rises FY2021 USD 162.09, FY2025 USD 172.09. RevPAR growth comes from rate, not demand; the trailing twelve months alone do not show it.
 
 3. Open each finding, read the quoted evidence, then click **Accept**, **Reject** or **Ask for support**. A person decides; Pactlab only drafts.
 
@@ -212,7 +213,7 @@ On **Bidders**, **Offers side by side** sets the two offers next to each other �
 | File | What it is | Upload it? |
 |---|---|---|
 | `invoice-lines.csv` | 120 revenue lines, one per revenue-channel settlement per month | **Yes** — billing export step |
-| `operating-history.csv` | Monthly operating history from the property-management system (24 rows) | **Yes** — industry data step |
+| `operating-history.csv` | Monthly operating history from the property-management system, January 2021 to September 2026 (69 rows) | **Yes** — industry data step |
 | `str-benchmark.csv` | STR benchmark report against the competitive set, by month (12 rows) | **Yes** — industry data step |
 | `agreements-register.csv` | Agreements register: the franchise and management agreements’ term, fees and early-termination penalty (2 rows) | **Yes** — industry data step |
 | `pip-schedule.csv` | The brand’s property improvement plan: items, estimated cost and due dates (4 rows) | **Yes** — industry data step |
@@ -229,7 +230,7 @@ On **Bidders**, **Offers side by side** sets the two offers next to each other �
 ## Notes
 
 - No guest data: every figure is a property aggregate by month.
-- `pnl.csv` holds FY2021–FY2025, read side by side on **Finances**; the operating history holds the last 24 months, so occupancy, ADR and RevPAR history asks the seller for earlier years.
+- `pnl.csv` and `operating-history.csv` hold FY2021–FY2025 (the operating history runs on to September 2026), read side by side on **Finances** with occupancy, ADR and RevPAR by year.
 - Diligence support only: the pack reconciles documents, dates and arithmetic. It never opines on the flag’s worth or the market.
 
 ## Intake test — hand over the whole data room

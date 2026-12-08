@@ -2,121 +2,135 @@ St. Brennan Health B.V. — data-room extracts (synthetic demo data)
 
 Each page reproduces one structured extract from this folder. All names and figures are fictional.
 ---page---
-census.csv — Admissions and census by service line
+census.csv — Admissions and census by service line, January 2021 to September 2026
 
 month | service_line | admissions | patient_days | average_daily_census
-2025-10 | Cardiology | 310 | 1271 | 42.4
-2025-10 | Orthopaedics | 260 | 832 | 27.7
-2025-10 | Maternity | 190 | 456 | 15.2
-2025-10 | General medicine | 520 | 1976 | 65.9
-2025-11 | Cardiology | 310 | 1271 | 42.4
-2025-11 | Orthopaedics | 260 | 832 | 27.7
-2025-11 | Maternity | 190 | 456 | 15.2
-2025-11 | General medicine | 520 | 1976 | 65.9
-2025-12 | Cardiology | 310 | 1271 | 42.4
-2025-12 | Orthopaedics | 260 | 832 | 27.7
-2025-12 | Maternity | 190 | 456 | 15.2
-2025-12 | General medicine | 520 | 1976 | 65.9
-2026-01 | Cardiology | 310 | 1271 | 42.4
-2026-01 | Orthopaedics | 260 | 832 | 27.7
-2026-01 | Maternity | 190 | 456 | 15.2
-2026-01 | General medicine | 520 | 1976 | 65.9
-2026-02 | Cardiology | 310 | 1271 | 42.4
-2026-02 | Orthopaedics | 260 | 832 | 27.7
-2026-02 | Maternity | 190 | 456 | 15.2
-2026-02 | General medicine | 520 | 1976 | 65.9
-2026-03 | Cardiology | 310 | 1271 | 42.4
-2026-03 | Orthopaedics | 260 | 832 | 27.7
-2026-03 | Maternity | 190 | 456 | 15.2
-2026-03 | General medicine | 520 | 1976 | 65.9
-2026-04 | Cardiology | 310 | 1271 | 42.4
-2026-04 | Orthopaedics | 260 | 832 | 27.7
-2026-04 | Maternity | 190 | 456 | 15.2
-2026-04 | General medicine | 520 | 1976 | 65.9
-2026-05 | Cardiology | 310 | 1271 | 42.4
-2026-05 | Orthopaedics | 260 | 832 | 27.7
-2026-05 | Maternity | 190 | 456 | 15.2
-2026-05 | General medicine | 520 | 1976 | 65.9
-2026-06 | Cardiology | 310 | 1271 | 42.4
-2026-06 | Orthopaedics | 260 | 832 | 27.7
-2026-06 | Maternity | 190 | 456 | 15.2
-2026-06 | General medicine | 520 | 1976 | 65.9
-2026-07 | Cardiology | 310 | 1271 | 42.4
-2026-07 | Orthopaedics | 260 | 832 | 27.7
-2026-07 | Maternity | 190 | 456 | 15.2
-2026-07 | General medicine | 520 | 1976 | 65.9
-2026-08 | Cardiology | 310 | 1271 | 42.4
-2026-08 | Orthopaedics | 260 | 832 | 27.7
-2026-08 | Maternity | 190 | 456 | 15.2
-2026-08 | General medicine | 520 | 1976 | 65.9
-2026-09 | Cardiology | 310 | 1271 | 42.4
-2026-09 | Orthopaedics | 260 | 832 | 27.7
-2026-09 | Maternity | 190 | 456 | 15.2
-2026-09 | General medicine | 520 | 1976 | 65.9
+2021-01 | Cardiology | 359 | 1471 | 49.0
+2021-01 | Orthopaedics | 301 | 963 | 32.1
+2021-01 | Maternity | 221 | 530 | 17.7
+2021-01 | General medicine | 607 | 2306 | 76.9
+2021-02 | Cardiology | 358 | 1467 | 48.9
+2021-02 | Orthopaedics | 302 | 966 | 32.2
+2021-02 | Maternity | 220 | 528 | 17.6
+2021-02 | General medicine | 603 | 2291 | 76.4
+2021-03 | Cardiology | 360 | 1475 | 49.2
+2021-03 | Orthopaedics | 302 | 966 | 32.2
+2021-03 | Maternity | 222 | 532 | 17.7
+2021-03 | General medicine | 603 | 2291 | 76.4
+2021-04 | Cardiology | 362 | 1484 | 49.5
+2021-04 | Orthopaedics | 301 | 963 | 32.1
+2021-04 | Maternity | 219 | 525 | 17.5
+2021-04 | General medicine | 601 | 2283 | 76.1
+2021-05 | Cardiology | 358 | 1467 | 48.9
+2021-05 | Orthopaedics | 300 | 960 | 32.0
+2021-05 | Maternity | 221 | 530 | 17.7
+2021-05 | General medicine | 602 | 2287 | 76.2
+2021-06 | Cardiology | 361 | 1480 | 49.3
+2021-06 | Orthopaedics | 302 | 966 | 32.2
+2021-06 | Maternity | 221 | 530 | 17.7
+2021-06 | General medicine | 607 | 2306 | 76.9
+2021-07 | Cardiology | 361 | 1480 | 49.3
+2021-07 | Orthopaedics | 300 | 960 | 32.0
+2021-07 | Maternity | 221 | 530 | 17.7
+2021-07 | General medicine | 602 | 2287 | 76.2
+2021-08 | Cardiology | 361 | 1480 | 49.3
+2021-08 | Orthopaedics | 303 | 969 | 32.3
+2021-08 | Maternity | 221 | 530 | 17.7
+2021-08 | General medicine | 605 | 2299 | 76.6
+2021-09 | Cardiology | 361 | 1480 | 49.3
+2021-09 | Orthopaedics | 302 | 966 | 32.2
+2021-09 | Maternity | 220 | 528 | 17.6
+2021-09 | General medicine | 606 | 2302 | 76.7
+2021-10 | Cardiology | 359 | 1471 | 49.0
+2021-10 | Orthopaedics | 303 | 969 | 32.3
+2021-10 | Maternity | 220 | 528 | 17.6
+2021-10 | General medicine | 600 | 2280 | 76.0
+2021-11 | Cardiology | 358 | 1467 | 48.9
+2021-11 | Orthopaedics | 301 | 963 | 32.1
+2021-11 | Maternity | 221 | 530 | 17.7
+2021-11 | General medicine | 600 | 2280 | 76.0
+2021-12 | Cardiology | 360 | 1475 | 49.2
+2021-12 | Orthopaedics | 303 | 969 | 32.3
+2021-12 | Maternity | 222 | 532 | 17.7
+2021-12 | General medicine | 600 | 2280 | 76.0
+2022-01 | Cardiology | 345 | 1414 | 47.1
+2022-01 | Orthopaedics | 292 | 934 | 31.1
+2022-01 | Maternity | 213 | 511 | 17.0
+2022-01 | General medicine | 583 | 2215 | 73.8
+2022-02 | Cardiology | 347 | 1422 | 47.4
+2022-02 | Orthopaedics | 292 | 934 | 31.1
+2022-02 | Maternity | 214 | 513 | 17.1
+2022-02 | General medicine | 580 | 2204 | 73.5
+2022-03 | Cardiology | 346 | 1418 | 47.3
+2022-03 | Orthopaedics | 293 | 937 | 31.2
+2022-03 | Maternity | 213 | 511 | 17.0
+2022-03 | General medicine | 581 | 2207 | 73.6
+… 216 more rows in census.csv
 ---page---
-payer-mix.csv — Gross charges and net revenue by payer
+payer-mix.csv — Gross charges and net revenue by payer, January 2021 to September 2026
 
 month | payer | gross_charges | net_revenue
-2025-10 | Government programme A (synthetic) | 5119520.05 | 1765351.74
-2025-10 | Commercial plan Keystone (synthetic) | 1717412.57 | 592211.23
-2025-10 | Government programme B (synthetic) | 1167612.65 | 402625.05
-2025-10 | Commercial plan Riverbend (synthetic) | 765708.58 | 264037.44
-2025-10 | Self-pay and other (synthetic) | 337586.16 | 116409.02
-2025-11 | Government programme A (synthetic) | 5040453.49 | 1738087.41
-2025-11 | Commercial plan Keystone (synthetic) | 1714104.28 | 591070.44
-2025-11 | Government programme B (synthetic) | 1142222.07 | 393869.68
-2025-11 | Commercial plan Riverbend (synthetic) | 772665.94 | 266436.53
-2025-11 | Self-pay and other (synthetic) | 327347.80 | 112878.55
-2025-12 | Government programme A (synthetic) | 5226461.72 | 1802228.18
-2025-12 | Commercial plan Keystone (synthetic) | 1720264.89 | 593194.79
-2025-12 | Government programme B (synthetic) | 1159203.95 | 399725.50
-2025-12 | Commercial plan Riverbend (synthetic) | 789473.99 | 272232.41
-2025-12 | Self-pay and other (synthetic) | 336409.54 | 116003.29
-2026-01 | Government programme A (synthetic) | 5076936.74 | 1750667.84
-2026-01 | Commercial plan Keystone (synthetic) | 1721340.21 | 593565.59
-2026-01 | Government programme B (synthetic) | 1168541.83 | 402945.46
-2026-01 | Commercial plan Riverbend (synthetic) | 773558.30 | 266744.24
-2026-01 | Self-pay and other (synthetic) | 339294.06 | 116997.95
-2026-02 | Government programme A (synthetic) | 5226798.79 | 1802344.41
-2026-02 | Commercial plan Keystone (synthetic) | 1727187.19 | 595581.79
-2026-02 | Government programme B (synthetic) | 1182392.52 | 407721.56
-2026-02 | Commercial plan Riverbend (synthetic) | 785597.04 | 270895.53
-2026-02 | Self-pay and other (synthetic) | 341588.27 | 117789.06
-2026-03 | Government programme A (synthetic) | 5200929.92 | 1793424.11
-2026-03 | Commercial plan Keystone (synthetic) | 1683391.16 | 580479.71
-2026-03 | Government programme B (synthetic) | 1171318.85 | 403903.05
-2026-03 | Commercial plan Riverbend (synthetic) | 797072.22 | 274852.49
-2026-03 | Self-pay and other (synthetic) | 333988.77 | 115168.54
-2026-04 | Government programme A (synthetic) | 5293629.46 | 1825389.47
-2026-04 | Commercial plan Keystone (synthetic) | 1689128.37 | 582458.06
-2026-04 | Government programme B (synthetic) | 1169865.71 | 403401.97
-2026-04 | Commercial plan Riverbend (synthetic) | 775495.29 | 267412.17
-2026-04 | Self-pay and other (synthetic) | 343911.20 | 118590.07
-2026-05 | Government programme A (synthetic) | 5275026.22 | 1818974.56
-2026-05 | Commercial plan Keystone (synthetic) | 1725206.06 | 594898.64
-2026-05 | Government programme B (synthetic) | 1193303.25 | 411483.88
-2026-05 | Commercial plan Riverbend (synthetic) | 786994.95 | 271377.57
-2026-05 | Self-pay and other (synthetic) | 332809.95 | 114762.05
-2026-06 | Government programme A (synthetic) | 5211195.05 | 1796963.81
-2026-06 | Commercial plan Keystone (synthetic) | 1700315.12 | 586315.56
-2026-06 | Government programme B (synthetic) | 1200452.39 | 413949.10
-2026-06 | Commercial plan Riverbend (synthetic) | 799984.34 | 275856.67
-2026-06 | Self-pay and other (synthetic) | 338567.34 | 116747.36
-2026-07 | Government programme A (synthetic) | 5237341.19 | 1805979.72
-2026-07 | Commercial plan Keystone (synthetic) | 1763649.79 | 608155.10
-2026-07 | Government programme B (synthetic) | 1192120.60 | 411076.07
-2026-07 | Commercial plan Riverbend (synthetic) | 791246.70 | 272843.69
-2026-07 | Self-pay and other (synthetic) | 339378.47 | 117027.06
-2026-08 | Government programme A (synthetic) | 5190843.23 | 1789945.94
-2026-08 | Commercial plan Keystone (synthetic) | 1763378.03 | 608061.39
-2026-08 | Government programme B (synthetic) | 1193303.19 | 411483.86
-2026-08 | Commercial plan Riverbend (synthetic) | 787875.34 | 271681.15
-2026-08 | Self-pay and other (synthetic) | 340943.78 | 117566.82
-2026-09 | Government programme A (synthetic) | 5360820.93 | 1848558.94
-2026-09 | Commercial plan Keystone (synthetic) | 1773898.85 | 611689.26
-2026-09 | Government programme B (synthetic) | 1209848.33 | 417189.08
-2026-09 | Commercial plan Riverbend (synthetic) | 799522.72 | 275697.49
-2026-09 | Self-pay and other (synthetic) | 342721.19 | 118179.72
+2021-01 | Government programme A (synthetic) | 4167087.46 | 1436926.71
+2021-01 | Commercial plan Keystone (synthetic) | 1464036.75 | 504840.26
+2021-01 | Government programme B (synthetic) | 959459.46 | 330848.09
+2021-01 | Commercial plan Riverbend (synthetic) | 662973.47 | 228611.54
+2021-01 | Self-pay and other (synthetic) | 287412.68 | 99107.82
+2021-02 | Government programme A (synthetic) | 4257130.52 | 1467976.04
+2021-02 | Commercial plan Keystone (synthetic) | 1472356.71 | 507709.21
+2021-02 | Government programme B (synthetic) | 956815.50 | 329936.38
+2021-02 | Commercial plan Riverbend (synthetic) | 665093.69 | 229342.65
+2021-02 | Self-pay and other (synthetic) | 279130.95 | 96252.05
+2021-03 | Government programme A (synthetic) | 4223322.72 | 1456318.18
+2021-03 | Commercial plan Keystone (synthetic) | 1432562.50 | 493987.07
+2021-03 | Government programme B (synthetic) | 960171.82 | 331093.73
+2021-03 | Commercial plan Riverbend (synthetic) | 654314.76 | 225625.78
+2021-03 | Self-pay and other (synthetic) | 278662.22 | 96090.42
+2021-04 | Government programme A (synthetic) | 4229992.08 | 1458617.96
+2021-04 | Commercial plan Keystone (synthetic) | 1488667.93 | 513333.77
+2021-04 | Government programme B (synthetic) | 981668.18 | 338506.27
+2021-04 | Commercial plan Riverbend (synthetic) | 668760.01 | 230606.90
+2021-04 | Self-pay and other (synthetic) | 286190.88 | 98686.51
+2021-05 | Government programme A (synthetic) | 4308886.64 | 1485822.98
+2021-05 | Commercial plan Keystone (synthetic) | 1461427.60 | 503940.55
+2021-05 | Government programme B (synthetic) | 962715.49 | 331970.86
+2021-05 | Commercial plan Riverbend (synthetic) | 673217.25 | 232143.88
+2021-05 | Self-pay and other (synthetic) | 282621.88 | 97455.82
+2021-06 | Government programme A (synthetic) | 4334749.02 | 1494741.04
+2021-06 | Commercial plan Keystone (synthetic) | 1473173.32 | 507990.80
+2021-06 | Government programme B (synthetic) | 980801.52 | 338207.42
+2021-06 | Commercial plan Riverbend (synthetic) | 653444.33 | 225325.63
+2021-06 | Self-pay and other (synthetic) | 287595.47 | 99170.85
+2021-07 | Government programme A (synthetic) | 4403976.05 | 1518612.43
+2021-07 | Commercial plan Keystone (synthetic) | 1453522.51 | 501214.66
+2021-07 | Government programme B (synthetic) | 973516.05 | 335695.19
+2021-07 | Commercial plan Riverbend (synthetic) | 657337.23 | 226668.01
+2021-07 | Self-pay and other (synthetic) | 283774.16 | 97853.16
+2021-08 | Government programme A (synthetic) | 4300501.00 | 1482931.38
+2021-08 | Commercial plan Keystone (synthetic) | 1471657.66 | 507468.16
+2021-08 | Government programme B (synthetic) | 981368.58 | 338402.96
+2021-08 | Commercial plan Riverbend (synthetic) | 674147.72 | 232464.73
+2021-08 | Self-pay and other (synthetic) | 292061.78 | 100710.96
+2021-09 | Government programme A (synthetic) | 4334721.52 | 1494731.56
+2021-09 | Commercial plan Keystone (synthetic) | 1509349.63 | 520465.39
+2021-09 | Government programme B (synthetic) | 975309.53 | 336313.63
+2021-09 | Commercial plan Riverbend (synthetic) | 677242.80 | 233532.00
+2021-09 | Self-pay and other (synthetic) | 291087.76 | 100375.09
+2021-10 | Government programme A (synthetic) | 4317178.58 | 1488682.27
+2021-10 | Commercial plan Keystone (synthetic) | 1483331.93 | 511493.77
+2021-10 | Government programme B (synthetic) | 1001257.45 | 345261.19
+2021-10 | Commercial plan Riverbend (synthetic) | 677459.02 | 233606.56
+2021-10 | Self-pay and other (synthetic) | 291613.10 | 100556.24
+2021-11 | Government programme A (synthetic) | 4422046.35 | 1524843.57
+2021-11 | Commercial plan Keystone (synthetic) | 1518120.42 | 523489.80
+2021-11 | Government programme B (synthetic) | 983658.42 | 339192.56
+2021-11 | Commercial plan Riverbend (synthetic) | 668228.35 | 230423.57
+2021-11 | Self-pay and other (synthetic) | 286031.50 | 98631.55
+2021-12 | Government programme A (synthetic) | 4402386.79 | 1518064.41
+2021-12 | Commercial plan Keystone (synthetic) | 1524023.86 | 525525.47
+2021-12 | Government programme B (synthetic) | 1015559.79 | 350193.03
+2021-12 | Commercial plan Riverbend (synthetic) | 677268.18 | 233540.75
+2021-12 | Self-pay and other (synthetic) | 292373.59 | 100818.48
+… 285 more rows in payer-mix.csv
 ---page---
 pnl.csv — Profit and loss by fiscal year, FY2021 to FY2025
 
@@ -133,10 +147,10 @@ General and administrative | 2559789.19 | 2665535.48 | 2771281.75 | 2884320.88 |
 cost-reports.csv — Filed cost reports: beds, bed days, patient days by programme, total costs and net patient revenue by fiscal year
 
 fiscal_year | period_end | beds | bed_days_available | patient_days | medicare_days | medicaid_days | total_costs | net_patient_revenue
-2021 | 2021-12-31 | 220 | 80300 | 54420 | 22312 | 9251 | 28442102.19 | 31280000.00
-2022 | 2022-12-31 | 220 | 80300 | 54420 | 22312 | 9251 | 29617060.83 | 32568000.00
-2023 | 2023-12-31 | 220 | 80300 | 54420 | 22312 | 9251 | 30792019.46 | 33856000.00
-2024 | 2024-12-31 | 220 | 80300 | 54420 | 22312 | 9251 | 32048009.73 | 35236000.00
+2021 | 2021-12-31 | 220 | 80300 | 63122 | 25880 | 10731 | 28442102.19 | 31280000.00
+2022 | 2022-12-31 | 220 | 80300 | 60876 | 24959 | 10349 | 29617060.83 | 32568000.00
+2023 | 2023-12-31 | 220 | 80300 | 58769 | 24095 | 9991 | 30792019.46 | 33856000.00
+2024 | 2024-12-31 | 220 | 80300 | 56591 | 23202 | 9620 | 32048009.73 | 35236000.00
 2025 | 2025-12-31 | 220 | 80300 | 54420 | 22312 | 9251 | 33304000.00 | 36616000.00
 ---page---
 hospital-capex.csv — Capital expenditure by fiscal year and category, from the fixed-asset register

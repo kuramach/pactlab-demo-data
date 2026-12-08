@@ -1,0 +1,4 @@
+state,regulator,lay_ownership,licensed_only,fee_splitting,source
+AZ,Arizona Supreme Court (alternative business structures),permitted,,permitted,Ownership regime memo §2.2 (synthetic)
+CA,State Bar of California,prohibited,ownership; legal_fees; lawyer_staff; client_trust_account; client_files,prohibited,Ownership regime memo §2.1 (synthetic)
+UT,Utah Supreme Court (regulatory sandbox),permitted,,permitted,Ownership regime memo §2.3 (synthetic)

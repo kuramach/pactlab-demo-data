@@ -59,8 +59,8 @@ Open the **Sources** tab and scroll to **Industry data**. Upload these files one
 
 | # | Click | Choose the file | Then | Button should read |
 |---|---|---|---|---|
-| 1 | **Upload census** | `census.csv` | **Upload and map columns** → **Check every row** | **Import 48 rows** |
-| 2 | **Upload payer mix** | `payer-mix.csv` | **Upload and map columns** → **Check every row** | **Import 60 rows** |
+| 1 | **Upload census** | `census.csv` | **Upload and map columns** → **Check every row** | **Import 276 rows** |
+| 2 | **Upload payer mix** | `payer-mix.csv` | **Upload and map columns** → **Check every row** | **Import 345 rows** |
 | 3 | **Upload filed cost reports** | `cost-reports.csv` | **Upload and map columns** → **Check every row** | **Import 5 rows** |
 | 4 | **Upload capital expenditure by year** | `hospital-capex.csv` | **Upload and map columns** → **Check every row** | **Import 15 rows** |
 | 5 | **Upload provider roster** | `provider-roster.csv` | **Upload and map columns** → **Check every row** | **Import 16 rows** |
@@ -95,12 +95,12 @@ Open the **Sources** tab, scroll to **Industry data** and click **Upload profit 
 2. Say what each line is: the two lines ending in *revenue* are **Revenue**, `Cost of care: salaries and benefits` is **Cost of revenue**, and the rest are **Operating expenses**.
 3. **Check every row**, then **Import 40 rows**.
 
-**You should see:** the import succeed. **Finances** shows the five years side by side with admissions and patient days, and the checks in the next step read every year.
+**You should see:** the import succeed. **Finances** shows the five years side by side with admissions, patient days, average daily census and the government share of net revenue, and the checks in the next step read every year.
 
 ## Step 6 — Run the checks and review the findings
 
 1. Open the **Findings** tab → **Run hospitals checks**.
-2. **You should see exactly these 12 findings** (running the checks again adds nothing):
+2. **You should see exactly these 13 findings** (running the checks again adds nothing):
 
    1. **Earnings concentrated in one payer** — Government programme A (synthetic) is 56.7% of September 2026 net revenue.
    2. **Accreditation does not transfer automatically** — `documents/01-accreditation-record.pdf` page 2 — make it a closing condition.
@@ -114,6 +114,7 @@ Open the **Sources** tab, scroll to **Industry data** and click **Upload profit 
    10. **Quality claim verified: Overall star rating** — `documents/08-quality-ratings-report.pdf` states the same 4 stars.
    11. **Quality claim not verified: Hospital safety grade** — no reporting document supplied states the safety grade the deck claims.
    12. **P&L trend, 2021–2025** — every imported year side by side: revenue, growth, margins and the staff, supplies, purchased services and repairs ratios.
+   13. **Admissions falling every year, FY2021–FY2025** — `census.csv` by calendar year — admissions fall FY2021 17,825, FY2022 17,212, FY2023 16,576, FY2024 15,956, FY2025 15,360 while net patient revenue in `pnl.csv` rises from USD 34,000,000 to USD 39,800,000. Growth comes from rate and mix, not volume; the trailing twelve months alone do not show it.
 
 3. Open each finding, read the quoted evidence, then click **Accept**, **Reject** or **Ask for support**. A person decides; Pactlab only drafts.
 
@@ -219,8 +220,8 @@ On **Bidders**, **Offers side by side** sets the two offers next to each other �
 | File | What it is | Upload it? |
 |---|---|---|
 | `invoice-lines.csv` | 120 revenue lines, one per payer net-revenue settlement per month | **Yes** — billing export step |
-| `census.csv` | Admissions and census by service line (48 rows) | **Yes** — industry data step |
-| `payer-mix.csv` | Gross charges and net revenue by payer (60 rows) | **Yes** — industry data step |
+| `census.csv` | Admissions and census by service line, January 2021 to September 2026 (276 rows) | **Yes** — industry data step |
+| `payer-mix.csv` | Gross charges and net revenue by payer, January 2021 to September 2026 (345 rows) | **Yes** — industry data step |
 | `pnl.csv` | Profit and loss by fiscal year, FY2021 to FY2025 (8 lines) | **Yes** — P&L step |
 | `cost-reports.csv` | Filed cost reports: beds, bed days, patient days by programme, total costs and net patient revenue by fiscal year (5 rows) | **Yes** — industry data step |
 | `hospital-capex.csv` | Capital expenditure by fiscal year and category, from the fixed-asset register (15 rows) | **Yes** — industry data step |
@@ -244,7 +245,7 @@ On **Bidders**, **Offers side by side** sets the two offers next to each other �
 
 - Physician data is aggregate or pseudonymous (PH-01 … PH-16); Pactlab never sends people data to a model.
 - The medical-staff register, roster and payer contract register are the healthcare pack’s own imports, reused as they are; the hospital adds the department of each privilege and each contract’s rate basis.
-- `pnl.csv`, `cost-reports.csv` and `hospital-capex.csv` hold FY2021–FY2025, read side by side on **Finances**; the census holds the last twelve months, so admissions history asks the seller for earlier years.
+- `pnl.csv`, `cost-reports.csv`, `hospital-capex.csv`, the census and the payer mix hold FY2021–FY2025 (the census and payer mix run on to September 2026), read side by side on **Finances** with admissions, patient days, average daily census and the government programmes’ share of net revenue by year.
 - Diligence support only: the pack reconciles documents, dates and arithmetic. It never predicts a survey outcome or assesses the quality of care.
 
 ## Intake test — hand over the whole data room
