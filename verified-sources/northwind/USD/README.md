@@ -1,18 +1,25 @@
-# Verified sources: Northwind Analytics (synthetic)
+# Verified sources: Northwind Analytics (synthetic), in US dollars
 
 The independent side of Pactlab's cooked-books demo: the Stripe billing export of each of two synthetic
-QuickBooks Online companies. Every name and figure is invented; no real business is modelled.
+QuickBooks Online companies, in USD. Every name and figure is invented; no real business is modelled.
 
 | File | Company |
 |---|---|
 | `stripe-invoice-lines-northwind-cooked.csv` | `northwind-cooked`: the cooked books |
 | `stripe-invoice-lines-northwind-clean.csv` | `northwind-clean`: its clean twin |
 
-The ledgers are not files here. On a pact, the seller's contributor connects the synthetic company on
-**Sources → Verified sources** and Pactlab pulls it through its fixture transport, exactly as it pulls a real
-QuickBooks company. The buyer then uploads the matching file above as a Stripe billing export and runs
-forensics. The demo organization's "Cooked books demo (synthetic)" and "Clean books demo (synthetic)" are
-built this way; the pact's target is "Northwind Analytics, Inc. (synthetic)".
+The same two companies exist in USD, EUR and GBP (`../USD`, `../EUR`, `../GBP`). Every amount is the same
+number in each currency, so every planted defect below is the same in each; only the currency (and the
+company's country) differs.
+
+The ledgers are not files here. On a pact, the seller's contributor connects the synthetic company and
+Pactlab pulls it through its fixture transport, exactly as it pulls a real QuickBooks company:
+`POST /v1/deals/:dealId/verified-sources/quickbooks` with `{ "mode": "FIXTURE", "company": "northwind-cooked" }`
+(the synthetic bank of the same name: `POST /v1/deals/:dealId/verified-sources/bank` with
+`{ "bank": "northwind-cooked" }`). **Sources → Verified sources** offers the USD companies. The buyer then uploads the
+matching file above as a Stripe billing export and runs forensics. The demo organization's "Cooked books demo
+(synthetic)" and "Clean books demo (synthetic)" are built this way in USD; the pact's target is "Northwind
+Analytics, Inc. (synthetic)".
 
 ## Each planted defect and the draft it raises (`northwind-cooked`)
 
@@ -29,7 +36,7 @@ built this way; the pact's target is "Northwind Analytics, Inc. (synthetic)".
 Edit activity is *not available*: QuickBooks Online's API has no audit log. The company-age draft depends on
 the date: it stops firing once the company file is 12 months old (September 2027).
 
-## The clean twin
+## The clean twin (`northwind-clean`)
 
 **`northwind-clean`** raises none (the false-positive test): an older company file, invoices entered as they happen, ordinary amounts, its legal name the target's, and a Stripe export within 0.1% of its ledger every quarter (a few small invoices paid by bank transfer), so its revenue is level 5, "Revenue verified against Stripe: matches within 0.1%".
 

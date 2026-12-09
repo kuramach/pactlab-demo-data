@@ -41,7 +41,7 @@ Each pack comes in **USD**, **EUR** and **GBP**: the same business model as a se
 
 ## Verified sources
 
-[`verified-sources/northwind/`](verified-sources/northwind/): the Stripe billing exports of two synthetic QuickBooks Online companies, Northwind Analytics' cooked books and their clean twin. A pact pulls the ledgers themselves through Pactlab's fixture; upload the matching Stripe file and run forensics. The folder's README lists each planted defect and the draft it raises.
+[`verified-sources/northwind/`](verified-sources/northwind/) (`USD`, `EUR`, `GBP`): the Stripe billing exports of two synthetic QuickBooks Online companies, Northwind Analytics' cooked books and their clean twin, in each currency. A pact pulls the ledgers (and the synthetic banks) themselves through Pactlab's fixture; upload the matching Stripe file and run forensics. Each currency folder's README lists each planted defect and the draft it raises; the amounts, and so the defects, are the same in every currency.
 
 ## Case studies
 
